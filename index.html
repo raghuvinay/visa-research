@@ -1,0 +1,2257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Leisure Traveler — Visa Journey Research Report 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   DESIGN SYSTEM
+   Navy #002B5B  |  Coral #E8572A (P0)  |  Amber #F59E0B (P1)
+   Green #10B981 (P2)  |  Slate #64748B (body)  |  Inter font
+   ============================================================ */
+:root {
+  --navy:        #002B5B;
+  --navy-mid:    #00408A;
+  --navy-pale:   #EEF3FA;
+  --coral:       #E8572A;
+  --coral-lt:    #FEF0EB;
+  --coral-mid:   #C44922;
+  --amber:       #F59E0B;
+  --amber-lt:    #FFFBEB;
+  --green:       #10B981;
+  --green-lt:    #ECFDF5;
+  --slate:       #64748B;
+  --slate-lt:    #94A3B8;
+  --dark:        #0F172A;
+  --body:        #334155;
+  --bg:          #FFFFFF;
+  --bg-alt:      #F8FAFC;
+  --border:      #E2E8F0;
+  --border-lt:   #F1F5F9;
+  --font:        'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --max-w:       1160px;
+  --rad:         8px;
+  --rad-lg:      14px;
+  --sh-sm:       0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.04);
+  --sh-md:       0 4px 12px rgba(0,0,0,.08), 0 2px 4px rgba(0,0,0,.04);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font);
+  color: var(--body);
+  background: var(--bg);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- Containers ---- */
+.wrap    { max-width: var(--max-w); margin: 0 auto; padding: 0 36px; }
+.section { padding: 72px 0; }
+.section-alt { background: var(--bg-alt); }
+
+/* ---- Type Scale ---- */
+.eyebrow  { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; }
+h1        { font-size: 44px; font-weight: 800; color: var(--navy); line-height: 1.1; letter-spacing: -1px; }
+h2        { font-size: 30px; font-weight: 700; color: var(--navy); line-height: 1.25; letter-spacing: -.3px; }
+h3        { font-size: 20px; font-weight: 600; color: var(--dark); line-height: 1.35; }
+h4        { font-size: 16px; font-weight: 600; color: var(--dark); }
+p         { margin-bottom: 14px; }
+p:last-child { margin-bottom: 0; }
+a         { color: var(--navy); }
+
+/* ---- Anchor offset for sticky nav ---- */
+.anchor { scroll-margin-top: 58px; }
+
+/* ---- Grid helpers ---- */
+.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+.g4 { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; }
+
+/* ---- Cards ---- */
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--rad-lg);
+  padding: 28px;
+  box-shadow: var(--sh-sm);
+}
+.card-navy {
+  background: var(--navy);
+  border: none;
+  border-radius: var(--rad-lg);
+  padding: 28px;
+}
+.card-navy h3, .card-navy h4, .card-navy p, .card-navy li { color: rgba(255,255,255,.88); }
+.card-navy .big-num { color: #FFA07A; }
+
+/* ---- Stat Cells ---- */
+.big-num     { font-size: 56px; font-weight: 800; line-height: 1; letter-spacing: -2px; color: var(--coral); }
+.stat-label  { font-size: 13px; font-weight: 500; color: var(--slate); text-transform: uppercase; letter-spacing: .5px; margin-top: 6px; }
+.stat-sub    { font-size: 12px; color: var(--slate-lt); margin-top: 4px; }
+
+/* ---- Priority Badges ---- */
+.badge { display: inline-block; padding: 2px 9px; border-radius: 20px; font-size: 11px; font-weight: 700; letter-spacing: .2px; white-space: nowrap; }
+.p0   { background: var(--coral-lt);  color: var(--coral);  border: 1px solid rgba(232,87,42,.18); }
+.p1   { background: var(--amber-lt);  color: #92400E;       border: 1px solid rgba(245,158,11,.2); }
+.p2   { background: var(--green-lt);  color: #065F46;       border: 1px solid rgba(16,185,129,.2); }
+.p3   { background: var(--bg-alt);    color: var(--slate);  border: 1px solid var(--border); }
+.tag-navy { background: var(--navy-pale); color: var(--navy); border: 1px solid rgba(0,43,91,.12); }
+
+/* ---- TL;DR Box ---- */
+.tldr {
+  background: var(--navy-pale);
+  border-left: 4px solid var(--navy);
+  border-radius: 0 var(--rad) var(--rad) 0;
+  padding: 22px 26px;
+  margin: 26px 0;
+}
+.tldr-head { font-size: 10px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--navy); margin-bottom: 12px; }
+.tldr ul   { list-style: none; }
+.tldr li   { position: relative; padding-left: 18px; margin-bottom: 9px; font-size: 14.5px; }
+.tldr li::before { content: '→'; position: absolute; left: 0; color: var(--navy); font-weight: 700; }
+.tldr li:last-child { margin-bottom: 0; }
+
+/* ---- Quote Block ---- */
+.quote {
+  border-left: 3px solid var(--coral);
+  padding: 14px 18px;
+  margin: 18px 0;
+  background: var(--coral-lt);
+  border-radius: 0 var(--rad) var(--rad) 0;
+}
+.quote-text   { font-style: italic; font-size: 14.5px; color: var(--dark); line-height: 1.55; }
+.quote-source { font-size: 11.5px; color: var(--slate); margin-top: 7px; font-weight: 500; }
+
+/* ---- Warning / Info Boxes ---- */
+.warn-box {
+  background: var(--amber-lt);
+  border: 1px solid #FDE68A;
+  border-radius: var(--rad);
+  padding: 14px 18px;
+  margin: 14px 0;
+  font-size: 14px;
+}
+.warn-box strong { color: #92400E; }
+
+.info-box {
+  background: var(--navy-pale);
+  border: 1px solid rgba(0,43,91,.12);
+  border-radius: var(--rad);
+  padding: 14px 18px;
+  margin: 14px 0;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+/* ---- Tables ---- */
+.table-wrap { overflow-x: auto; margin: 18px 0; border-radius: var(--rad); box-shadow: var(--sh-sm); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+thead th { background: var(--navy); color: #fff; padding: 11px 15px; text-align: left; font-weight: 600; font-size: 12px; letter-spacing: .3px; }
+tbody td { padding: 11px 15px; border-bottom: 1px solid var(--border-lt); vertical-align: top; line-height: 1.45; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) td { background: var(--bg-alt); }
+tbody tr:hover td { background: var(--navy-pale); }
+
+/* ---- Effort Tags ---- */
+.eff { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 700; }
+.eff-lo { background: #DCFCE7; color: #166534; }
+.eff-md { background: #FEF9C3; color: #854D0E; }
+.eff-hi { background: #FEE2E2; color: #991B1B; }
+
+/* ---- Accordion (Details/Summary) ---- */
+details {
+  border: 1px solid var(--border);
+  border-radius: var(--rad);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+summary {
+  padding: 15px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14.5px;
+  color: var(--navy);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  user-select: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; font-size: 18px; color: var(--slate-lt); flex-shrink: 0; }
+details[open] summary::after { content: '−'; }
+details[open] summary { border-bottom: 1px solid var(--border); background: var(--navy-pale); color: var(--navy); }
+.det-body { padding: 18px 20px; }
+
+/* ---- Bullet List ---- */
+.bul { list-style: none; }
+.bul li { position: relative; padding-left: 18px; margin-bottom: 8px; font-size: 14.5px; }
+.bul li::before { content: '•'; position: absolute; left: 0; color: var(--coral); font-weight: 800; }
+
+/* ---- Journey Stage Cards ---- */
+.stage { border-radius: var(--rad-lg); overflow: hidden; margin-bottom: 20px; box-shadow: var(--sh-md); }
+.stage-head { padding: 18px 24px; color: #fff; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.stage-head h3 { color: #fff; margin: 0; font-size: 19px; }
+.stage-head .stage-num { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,.65); margin-bottom: 5px; }
+.stage-body { padding: 22px 24px; background: var(--bg); border: 1px solid var(--border); border-top: none; border-radius: 0 0 var(--rad-lg) var(--rad-lg); }
+.anxiety-row { display: flex; align-items: center; gap: 10px; }
+.anxiety-bar-bg { width: 80px; height: 6px; background: rgba(255,255,255,.25); border-radius: 3px; overflow: hidden; flex-shrink: 0; }
+.anxiety-fill { height: 100%; background: #fff; border-radius: 3px; }
+.anxiety-label { font-size: 12px; font-weight: 600; color: rgba(255,255,255,.85); white-space: nowrap; }
+.opp-block { background: var(--navy-pale); border-radius: var(--rad); padding: 16px 18px; margin-top: 16px; }
+.opp-block h4 { color: var(--navy); font-size: 13px; text-transform: uppercase; letter-spacing: .8px; margin-bottom: 10px; }
+
+/* Stage gradient colors */
+.s0-bg { background: linear-gradient(135deg,#10B981,#059669); }
+.s1-bg { background: linear-gradient(135deg,#3B82F6,#1D4ED8); }
+.s2-bg { background: linear-gradient(135deg,#F59E0B,#D97706); }
+.s3-bg { background: linear-gradient(135deg,#EF4444,#B91C1C); }
+.s4-bg { background: linear-gradient(135deg,#8B5CF6,#6D28D9); }
+.s5-bg { background: linear-gradient(135deg,#1E293B,#0F172A); }
+.s6a-bg { background: linear-gradient(135deg,#10B981,#059669); }
+.s6b-bg { background: linear-gradient(135deg,#E8572A,#C44922); }
+
+/* Substage */
+.substage { background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--rad); padding: 18px 20px; margin: 14px 0; }
+.substage h4 { color: var(--navy); margin-bottom: 8px; font-size: 15px; }
+
+/* ---- Pain Cluster ---- */
+.pain-cluster { border: 1px solid var(--border); border-radius: var(--rad-lg); overflow: hidden; margin-bottom: 24px; box-shadow: var(--sh-sm); }
+.pain-cluster-head { background: var(--navy); padding: 18px 24px; }
+.pain-cluster-head h3 { color: #fff; font-size: 17px; }
+.pain-cluster-head .pain-meta { font-size: 12px; color: rgba(255,255,255,.65); margin-top: 4px; }
+.pain-cluster-body { padding: 0; }
+
+/* ---- Product Bet Cards ---- */
+.bet { border: 1px solid var(--border); border-radius: var(--rad-lg); overflow: hidden; box-shadow: var(--sh-md); }
+.bet-head { background: var(--navy); padding: 22px 26px; }
+.bet-n    { font-size: 11px; font-weight: 700; color: rgba(255,255,255,.55); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 6px; }
+.bet-head h3 { color: #fff; font-size: 20px; font-weight: 700; }
+.bet-tagline { font-size: 13px; color: rgba(255,255,255,.7); margin-top: 8px; font-style: italic; }
+.bet-body { padding: 22px 26px; }
+.bet-impact { display: flex; flex-wrap: wrap; gap: 7px; margin: 14px 0; }
+.bet-impact span { background: var(--navy-pale); color: var(--navy); padding: 3px 11px; border-radius: 20px; font-size: 12px; font-weight: 500; }
+
+/* ---- Anxiety Curve SVG ---- */
+.curve-wrap { background: #0F172A; border-radius: var(--rad-lg); padding: 28px 24px; margin: 32px 0; }
+.curve-title { color: rgba(255,255,255,.6); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px; }
+
+/* ---- Heat map cells ---- */
+.h4 { background:#FEE2E2; }
+.h3 { background:#FEF3C7; }
+.h2 { background:#DCFCE7; }
+.h1 { background:#F8FAFC; }
+.dot-red    { color: #E8572A; font-weight: 800; }
+.dot-orange { color: #F59E0B; font-weight: 800; }
+.dot-grey   { color: #94A3B8; }
+
+/* ---- Misc Helpers ---- */
+.divider { width: 44px; height: 4px; background: var(--coral); border-radius: 2px; margin: 16px 0 24px; }
+.mt8  { margin-top: 8px; }
+.mt16 { margin-top: 16px; }
+.mt24 { margin-top: 24px; }
+.mt32 { margin-top: 32px; }
+.mb8  { margin-bottom: 8px; }
+.mb16 { margin-bottom: 16px; }
+.mb24 { margin-bottom: 24px; }
+.text-sm   { font-size: 13.5px; }
+.text-muted { color: var(--slate); }
+.text-navy { color: var(--navy); font-weight: 600; }
+.fw700 { font-weight: 700; }
+.italic { font-style: italic; }
+
+/* ---- Sticky Nav ---- */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 6px rgba(0,0,0,.06);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 36px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.nav-inner::-webkit-scrollbar { display: none; }
+.nav-brand {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--navy);
+  white-space: nowrap;
+  padding: 0 18px 0 0;
+  margin-right: 6px;
+  border-right: 1px solid var(--border);
+  line-height: 50px;
+  flex-shrink: 0;
+}
+.nav-link {
+  display: block;
+  padding: 0 14px;
+  line-height: 50px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--slate);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color .15s, border-color .15s;
+  flex-shrink: 0;
+}
+.nav-link:hover { color: var(--navy); border-bottom-color: var(--border); }
+
+/* ---- Hero ---- */
+.hero { background: var(--navy); padding: 72px 0 64px; }
+.hero-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(255,255,255,.5); margin-bottom: 18px; }
+.hero h1 { color: #fff; font-size: 48px; font-weight: 800; line-height: 1.08; letter-spacing: -1.5px; max-width: 760px; margin-bottom: 18px; }
+.hero-sub { font-size: 18px; color: rgba(255,255,255,.72); max-width: 600px; line-height: 1.55; margin-bottom: 36px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 6px 20px; border-top: 1px solid rgba(255,255,255,.12); padding-top: 26px; }
+.hero-meta span { font-size: 12.5px; color: rgba(255,255,255,.65); }
+.hero-meta strong { color: rgba(255,255,255,.9); }
+.hero-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; margin-top: 40px; padding-top: 36px; border-top: 1px solid rgba(255,255,255,.12); }
+.hero-stat { text-align: center; padding: 0 20px; border-right: 1px solid rgba(255,255,255,.1); }
+.hero-stat:last-child { border-right: none; }
+.hero-stat-n { font-size: 38px; font-weight: 800; color: #fff; line-height: 1; }
+.hero-stat-l { font-size: 11.5px; color: rgba(255,255,255,.55); margin-top: 6px; line-height: 1.35; text-transform: uppercase; letter-spacing: .4px; }
+
+/* ---- Section Header ---- */
+.sec-hd { margin-bottom: 40px; }
+.sec-hd p { font-size: 17px; color: var(--slate); max-width: 680px; margin-top: 12px; line-height: 1.55; }
+
+/* ---- Responsive ---- */
+@media (max-width: 860px) {
+  .wrap { padding: 0 20px; }
+  .hero h1 { font-size: 32px; }
+  .hero-stats { grid-template-columns: repeat(2,1fr); gap: 20px 0; }
+  .g2, .g3, .g4 { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .hero h1 { font-size: 26px; }
+  .big-num { font-size: 40px; }
+  h2 { font-size: 22px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     STICKY NAV
+     ============================================================ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">SCAPIA · VISA RESEARCH</div>
+    <a class="nav-link" href="#exec">00 · Executive Summary</a>
+    <a class="nav-link" href="#opportunity">01 · Opportunity</a>
+    <a class="nav-link" href="#traveler">02 · The Traveler</a>
+    <a class="nav-link" href="#journey">03 · The Journey</a>
+    <a class="nav-link" href="#questions">04 · What They Ask</a>
+    <a class="nav-link" href="#broken">05 · What's Broken</a>
+    <a class="nav-link" href="#recs">06 · Product Bets</a>
+    <a class="nav-link" href="#appendix">Appendix</a>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-eyebrow">User Research Report · February 2026</div>
+    <h1>The Indian Leisure Traveler's Visa Journey</h1>
+    <p class="hero-sub">A full-stack research report on what Indian holiday travelers think, feel, and do at every stage of getting a visa — from first dream to departure gate.</p>
+    <div class="hero-meta">
+      <span><strong>Product context:</strong> Scapia (travel credit card &amp; visa platform)</span>
+      <span><strong>Traveler type:</strong> Indian leisure (family / friends / solo) — NOT work or student</span>
+      <span><strong>Top destinations:</strong> UAE, Schengen, UK, US, Vietnam, Japan, Thailand</span>
+      <span><strong>Research base:</strong> 2,148 CX calls + 298K-member Facebook group + 40+ sources</span>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-n">2,148</div>
+        <div class="hero-stat-l">Scapia CX calls<br>analyzed (Nov'25–Feb'26)</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-n">298K</div>
+        <div class="hero-stat-l">Tourist Helpline<br>Facebook Group members</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-n">182</div>
+        <div class="hero-stat-l">Real questions<br>mapped &amp; prioritized</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-n">40+</div>
+        <div class="hero-stat-l">Feature opportunities<br>mapped to pain points</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     00 · EXECUTIVE SUMMARY
+     ============================================================ -->
+<section class="section section-alt" id="exec">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">00 · Executive Summary</div>
+      <h2>The core thesis — in two sentences</h2>
+      <div class="divider"></div>
+      <p>The Indian visa experience is not an <strong>information problem</strong> — it is a <strong>trust and confidence problem.</strong> Indians broadly know what documents they need; what they don't have is the confidence that they're doing it right, and the reassurance that someone is looking out for them when things go silent.</p>
+    </div>
+
+    <!-- Fundamental Principle callout -->
+    <div style="background:var(--navy);border-radius:var(--rad-lg);padding:32px 36px;margin-bottom:40px;">
+      <div class="eyebrow" style="color:rgba(255,255,255,.5);">The Fundamental Product Principle</div>
+      <p style="color:#fff;font-size:19px;font-weight:600;line-height:1.5;max-width:720px;margin:0;">"The winning product makes the Indian traveler feel <em>confident</em>, not just <em>informed.</em> Every feature must be evaluated: does this reduce anxiety — or does it just add more information?"</p>
+    </div>
+
+    <!-- 5 Key Stats -->
+    <h3 class="mb16">5 numbers that define this problem</h3>
+    <div class="g4 mb24" style="gap:16px;">
+      <div class="card" style="text-align:center;padding:24px 16px;">
+        <div class="big-num">68%</div>
+        <div class="stat-label">of CX calls</div>
+        <div class="stat-sub">are about visa status — "where is my visa?"</div>
+      </div>
+      <div class="card" style="text-align:center;padding:24px 16px;">
+        <div class="big-num" style="color:var(--amber);">₹1.9L</div>
+        <div class="stat-label">at stake per trip</div>
+        <div class="stat-sub">avg. non-refundable exposure for a family of 4 to Europe</div>
+      </div>
+      <div class="card" style="text-align:center;padding:24px 16px;">
+        <div class="big-num" style="color:#3B82F6;">165K</div>
+        <div class="stat-label">Schengen rejections/yr</div>
+        <div class="stat-sub">Indian applicants — no product serves this post-rejection moment</div>
+      </div>
+      <div class="card" style="text-align:center;padding:24px 16px;">
+        <div class="big-num" style="color:var(--green);">5/5</div>
+        <div class="stat-label">peak anxiety stage</div>
+        <div class="stat-sub">is the Wait Limbo — AFTER the user has already paid</div>
+      </div>
+    </div>
+
+    <!-- Top 5 Product Bets teaser -->
+    <h3 class="mb16">The 5 Product Bets — at a glance</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Bet</th>
+            <th>Feature Cluster</th>
+            <th>Primary Impact</th>
+            <th>Priority</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="fw700" style="color:var(--coral);">1</td>
+            <td class="fw700">Eliminate the Black Box</td>
+            <td>Plain-language status + Expected date + Proactive delay alert</td>
+            <td>Eliminates ~50–68% of CX call volume</td>
+            <td><span class="badge p0">P0</span></td>
+          </tr>
+          <tr>
+            <td class="fw700" style="color:var(--coral);">2</td>
+            <td class="fw700">Stop Self-Sabotage Before It Happens</td>
+            <td>Balance calculator + "Don't lump-sum" warning + Profile checklist + "Too late" block</td>
+            <td>Prevents most common rejection causes</td>
+            <td><span class="badge p0">P0</span></td>
+          </tr>
+          <tr>
+            <td class="fw700" style="color:var(--coral);">3</td>
+            <td class="fw700">Own the VFS Slot Problem</td>
+            <td>Slot notifier + Country approval dashboard + Strategic recommender</td>
+            <td>Owns the #1 Schengen friction point</td>
+            <td><span class="badge p0">P0</span></td>
+          </tr>
+          <tr>
+            <td class="fw700" style="color:var(--coral);">4</td>
+            <td class="fw700">Make Rejection the Beginning</td>
+            <td>Rejection decoder + Reapplication roadmap + "Must disclose" guide</td>
+            <td>Re-engages 165K rejected applicants/yr</td>
+            <td><span class="badge p0">P0</span></td>
+          </tr>
+          <tr>
+            <td class="fw700" style="color:var(--coral);">5</td>
+            <td class="fw700">Trust Through Transparency (Anti-Atlys)</td>
+            <td>Refund policy upfront + Honest timelines + Real social proof</td>
+            <td>Brand differentiation, NPS flywheel</td>
+            <td><span class="badge p1">P1</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-sm text-muted mt16">→ Full detail on each bet in <a href="#recs">Section 06</a>. Full feature priority matrix in the <a href="#appendix">Appendix</a>.</p>
+
+    <!-- How to read -->
+    <div class="info-box mt24">
+      <strong>How to read this report:</strong> Each section opens with a <strong>TL;DR box</strong> for quick orientation. Full depth follows below. Use the sticky nav to jump. Accordions collapse heavy tables — click to expand. Best viewed in a browser; GitHub-hostable as a single HTML file.
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     01 · THE OPPORTUNITY
+     ============================================================ -->
+<section class="section" id="opportunity">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">01 · The Opportunity</div>
+      <h2>Why this market — and why now</h2>
+      <div class="divider"></div>
+      <p>India is the world's fastest-growing outbound leisure travel market. The visa process is the single largest friction point between an Indian traveler's dream and their departure. No product has solved it well.</p>
+    </div>
+
+    <div class="tldr">
+      <div class="tldr-head">TL;DR</div>
+      <ul>
+        <li>29.4M Indians took international trips in 2024 — growing at ~12% CAGR</li>
+        <li>4.5M+ Schengen visa applications from India annually; 165K+ rejections per year</li>
+        <li>UAE (38%), Vietnam (16%), Thailand are Scapia's highest-volume markets today</li>
+        <li>Post-Atlys trust collapse = a trust vacuum that a well-designed product can fill</li>
+        <li>The visa process — not cost or flight availability — is the primary trip-abandonment driver</li>
+      </ul>
+    </div>
+
+    <div class="g3 mt32">
+      <div class="card" style="text-align:center;">
+        <div class="big-num">29.4M</div>
+        <div class="stat-label">Indians traveled internationally</div>
+        <div class="stat-sub">In 2024; growing ~12% CAGR</div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div class="big-num" style="color:var(--amber);">4.5M+</div>
+        <div class="stat-label">Schengen applications/year</div>
+        <div class="stat-sub">From India. 165K+ rejections.</div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <div class="big-num" style="color:var(--green);">38%</div>
+        <div class="stat-label">UAE share of Scapia calls</div>
+        <div class="stat-sub">Largest single destination; Vietnam 16%</div>
+      </div>
+    </div>
+
+    <h3 class="mt32 mb16">The Financial Stakes of a Failed Application</h3>
+    <p>When an Indian family applies for a Schengen visa, here's what they have at risk:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Cost Component</th><th>Amount (Family of 4)</th><th>Refundable?</th></tr></thead>
+        <tbody>
+          <tr><td>Schengen visa fee (€90 × 4)</td><td>₹32,400</td><td class="dot-red">✗ No</td></tr>
+          <tr><td>VFS service fee</td><td>₹8,000–16,000</td><td class="dot-red">✗ No</td></tr>
+          <tr><td>Travel insurance premium</td><td>₹4,800–12,000</td><td class="dot-red">✗ Usually no</td></tr>
+          <tr><td>Hotel deposits / prepaid bookings</td><td>₹40,000–80,000</td><td class="dot-orange">~ Partial</td></tr>
+          <tr><td>Flight bookings (if not dummy)</td><td>₹80,000–1,60,000</td><td class="dot-orange">~ Partial</td></tr>
+          <tr><td><strong>Total non-refundable exposure</strong></td><td><strong>₹1,65,000 – 3,00,000</strong></td><td class="dot-red">✗</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="warn-box mt8"><strong>Why this matters for product:</strong> This is why users are so anxious during the wait. They're not just waiting for a stamp — they're waiting to find out if a family holiday worth ₹2+ lakh will happen.</div>
+
+    <h3 class="mt32 mb16">The Trust Vacuum (Post-Atlys)</h3>
+    <p>Atlys — India's most prominent visa-tech startup — built rapid trust with Indian travelers before losing it through overpromising and processing failures. The result: Indian travelers are again skeptical of digital platforms. They default to agents or VFS direct.</p>
+    <div class="g2 mt16">
+      <div class="card">
+        <h4>What users lost trust in</h4>
+        <ul class="bul mt8">
+          <li>Processing time promises not kept</li>
+          <li>No communication during delays</li>
+          <li>Refund friction after failures</li>
+          <li>Bot responses during crises</li>
+        </ul>
+      </div>
+      <div class="card" style="border-left: 4px solid var(--green);">
+        <h4 style="color:var(--green);">The white space Scapia can own</h4>
+        <ul class="bul mt8">
+          <li>Radical transparency about timelines</li>
+          <li>Proactive communication — never silent</li>
+          <li>Clear, upfront refund policy</li>
+          <li>Human support in crises</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     02 · THE TRAVELER
+     ============================================================ -->
+<section class="section section-alt" id="traveler">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">02 · The Traveler</div>
+      <h2>Who is the Indian leisure visa applicant?</h2>
+      <div class="divider"></div>
+      <p>Understanding who this person is — culturally, financially, emotionally — is the foundation of everything. This is not the affluent frequent flier. This is the aspiring middle-class Indian for whom an international trip is a significant life event.</p>
+    </div>
+
+    <div class="tldr">
+      <div class="tldr-head">TL;DR</div>
+      <ul>
+        <li>Age 25–42, tier-1 city, salaried professional (or small business owner); household income ₹8L–25L/yr</li>
+        <li>This is often their first or second international trip — every step feels high-stakes</li>
+        <li>Primary research behavior: WhatsApp groups, Facebook forums, YouTube vlogs — peer > official</li>
+        <li>Deep cultural anxiety: fear of rejection = social shame ("I told everyone we're going to Europe")</li>
+        <li>Agent instinct is strong — will pay ₹15K–25K to avoid dealing with the system themselves</li>
+      </ul>
+    </div>
+
+    <div class="g3 mt32">
+      <div class="card">
+        <div class="eyebrow" style="color:var(--navy);">Who they are</div>
+        <ul class="bul mt12">
+          <li>Age 25–42, urban (metro or tier-1 city)</li>
+          <li>Salaried: IT, finance, education, healthcare</li>
+          <li>Or: small business owner / freelancer</li>
+          <li>Household income: ₹8L–25L/year</li>
+          <li>Scapia user = credit card holder = aspirational</li>
+          <li>Planning: anniversary, honeymoon, birthday, family holiday</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="eyebrow" style="color:var(--navy);">How they research</div>
+        <ul class="bul mt12">
+          <li>WhatsApp group: "Anyone been to Vietnam recently?"</li>
+          <li>YouTube vlog: 30-minute "Europe from India complete guide"</li>
+          <li>Facebook: Tourist Helpline group (298.8K members)</li>
+          <li>Reddit: r/india, r/schengen</li>
+          <li>Google: "how much bank balance for Italy visa"</li>
+          <li><strong>Peers always trusted more than platforms</strong></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="eyebrow" style="color:var(--navy);">Trip profile</div>
+        <ul class="bul mt12">
+          <li><strong>Primary:</strong> UAE/Dubai, Vietnam, Thailand</li>
+          <li><strong>Aspirational:</strong> Schengen/Europe, UK</li>
+          <li><strong>Long-haul bucket list:</strong> US, Japan, Canada</li>
+          <li>Duration: 7–14 days typically</li>
+          <li>Budget: ₹80K–3L total trip cost per person</li>
+          <li>Group size: Couple (2) or family (3–5)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="mt32 mb16">The Psychological Profile</h3>
+    <div class="g2">
+      <div>
+        <h4 class="mb8">The Aspiration-Anxiety Tension</h4>
+        <p class="text-sm">The international trip is a dream. The visa process is a nightmare. The gap between "I'm going to Paris" and "What is an NOC letter?" is where trust is won or lost. Every product touchpoint must hold both: the aspiration ("You're going to Italy!") and the pragmatic ("Here's exactly what you need to make that happen").</p>
+
+        <h4 class="mb8 mt16">The Social Stakes</h4>
+        <p class="text-sm">This traveler has told their family, their colleagues, their WhatsApp groups about the trip. A visa rejection isn't just a bureaucratic failure — it's a social event. "I have to call everyone and tell them." This shame compounds the financial loss and drives the extreme anxiety of the Wait stage.</p>
+      </div>
+      <div>
+        <h4 class="mb8">The Agent Instinct</h4>
+        <p class="text-sm">At any moment of friction — no VFS slots, cover letter confusion, rejection — the user instinctively considers "just going to an agent." The product must eliminate friction faster than the agent option becomes attractive.</p>
+        <div class="info-box mt12">
+          <strong>The agent math they run in their head:</strong><br>
+          "My flights + hotel + visa fees = ₹1.9L non-refundable. Agent fee = ₹15,000–20,000. That's cheap insurance. I'll just pay."<br><br>
+          The product wins only if it makes the user feel <em>more safe</em> than the agent does — not cheaper, safer.
+        </div>
+
+        <h4 class="mb8 mt16">The Repeat Checker</h4>
+        <p class="text-sm">10–20 status checks per day is documented, common behavior during the Wait stage. Each check is an anxiety spike. The product must intercept this compulsive behavior with proactive reassurance.</p>
+      </div>
+    </div>
+
+    <h3 class="mt32 mb16">Traveler Segments (by employment type — affects document strategy)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Segment</th><th>Share (est.)</th><th>Key Document Challenges</th><th>Product Need</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="fw700">Salaried employee</td>
+            <td>~60%</td>
+            <td>NOC from employer (often refused), rental vs. owned home proof, low ITR filers</td>
+            <td>NOC template, rental agreement guidance</td>
+          </tr>
+          <tr>
+            <td class="fw700">Self-employed / Business owner</td>
+            <td>~20%</td>
+            <td>No salary slips, ITR mismatch (declared < actual), personal vs. business account</td>
+            <td>Profile-based checklist: GST/business docs path</td>
+          </tr>
+          <tr>
+            <td class="fw700">Freelancer / Gig worker</td>
+            <td>~8%</td>
+            <td>Informal income, no contracts, irregular bank deposits</td>
+            <td>Freelancer-specific financial proof guide</td>
+          </tr>
+          <tr>
+            <td class="fw700">Homemaker / Dependent</td>
+            <td>~7%</td>
+            <td>No personal income proof, applying with spouse</td>
+            <td>Sponsored application guide</td>
+          </tr>
+          <tr>
+            <td class="fw700">Student / Young professional</td>
+            <td>~5%</td>
+            <td>No ITR history, no property, no return ties — highest rejection risk profile</td>
+            <td>Student-specific checklist, ties-to-India guide</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     03 · THE JOURNEY MAP
+     ============================================================ -->
+<section class="section" id="journey">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">03 · The Journey Map</div>
+      <h2>7 stages, one anxiety curve</h2>
+      <div class="divider"></div>
+      <p>From the first Instagram travel reel to the visa decision, this is the complete emotional and practical journey of an Indian leisure traveler applying for a visa. Each stage covers: what they do, what they feel, where they get stuck, and where a product can intervene.</p>
+    </div>
+
+    <div class="tldr">
+      <div class="tldr-head">TL;DR — The Journey in 60 Seconds</div>
+      <ul>
+        <li><strong>Anxiety peaks at Stage 5 (Wait Limbo)</strong> — not at submission. The highest-value product intervention is AFTER the user has paid.</li>
+        <li><strong>Three critical decision points</strong>: (1) Reality Check — "Is this worth the stress?"; (2) Preparation — "Should I just pay an agent?"; (3) Rejection — "Do I try again?"</li>
+        <li><strong>The drop-off cascade</strong>: Many switch from Europe → Dubai/Vietnam the moment they see the Schengen document list.</li>
+        <li><strong>68% of CX call volume</strong> originates in Stage 5 (status checks during Wait Limbo).</li>
+        <li><strong>Approval (Stage 6A)</strong> is the single highest NPS moment — and almost every platform wastes it.</li>
+      </ul>
+    </div>
+
+    <!-- ANXIETY CURVE SVG -->
+    <div class="curve-wrap">
+      <div class="curve-title">Anxiety Curve — How stress changes across stages</div>
+      <svg viewBox="0 0 760 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;overflow:visible;">
+        <!-- Grid lines -->
+        <line x1="60" y1="20" x2="60" y2="165" stroke="rgba(255,255,255,.1)" stroke-width="1"/>
+        <line x1="60" y1="20" x2="740" y2="20" stroke="rgba(255,255,255,.07)" stroke-width="1" stroke-dasharray="4,4"/>
+        <line x1="60" y1="57" x2="740" y2="57" stroke="rgba(255,255,255,.07)" stroke-width="1" stroke-dasharray="4,4"/>
+        <line x1="60" y1="93" x2="740" y2="93" stroke="rgba(255,255,255,.07)" stroke-width="1" stroke-dasharray="4,4"/>
+        <line x1="60" y1="129" x2="740" y2="129" stroke="rgba(255,255,255,.07)" stroke-width="1" stroke-dasharray="4,4"/>
+        <!-- Y labels -->
+        <text x="50" y="24"  fill="rgba(255,255,255,.4)" font-size="10" text-anchor="end" font-family="Inter,sans-serif">5</text>
+        <text x="50" y="60"  fill="rgba(255,255,255,.4)" font-size="10" text-anchor="end" font-family="Inter,sans-serif">4</text>
+        <text x="50" y="96"  fill="rgba(255,255,255,.4)" font-size="10" text-anchor="end" font-family="Inter,sans-serif">3</text>
+        <text x="50" y="132" fill="rgba(255,255,255,.4)" font-size="10" text-anchor="end" font-family="Inter,sans-serif">2</text>
+        <text x="50" y="165" fill="rgba(255,255,255,.4)" font-size="10" text-anchor="end" font-family="Inter,sans-serif">1</text>
+        <text x="14" y="100" fill="rgba(255,255,255,.35)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif" transform="rotate(-90,14,100)">ANXIETY LEVEL</text>
+        <!-- Anxiety line (stages 0-5, then two outcomes) -->
+        <!-- Points: S0=165, S1=147, S2=111, S3=75, S4=111, S5=20, S6A=165, S6B=20 -->
+        <!-- x positions: S0=105, S1=195, S2=285, S3=375, S4=465, S5=555, S6A=645, S6B=645 -->
+        <polyline points="105,165 195,147 285,111 375,75 465,111 555,20" fill="none" stroke="#E8572A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <!-- S6A approval -->
+        <polyline points="555,20 645,155" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="5,3" stroke-linecap="round"/>
+        <!-- S6B rejection -->
+        <polyline points="555,20 645,20" fill="none" stroke="#E8572A" stroke-width="2.5" stroke-dasharray="5,3" stroke-linecap="round"/>
+        <!-- Dots -->
+        <circle cx="105" cy="165" r="5" fill="#10B981"/>
+        <circle cx="195" cy="147" r="5" fill="#3B82F6"/>
+        <circle cx="285" cy="111" r="5" fill="#F59E0B"/>
+        <circle cx="375" cy="75"  r="5" fill="#EF4444"/>
+        <circle cx="465" cy="111" r="5" fill="#8B5CF6"/>
+        <circle cx="555" cy="20"  r="6" fill="#E8572A" stroke="#fff" stroke-width="2"/>
+        <circle cx="645" cy="155" r="5" fill="#10B981"/>
+        <circle cx="645" cy="20"  r="5" fill="#E8572A"/>
+        <!-- Stage labels -->
+        <text x="105" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S0</text>
+        <text x="195" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S1</text>
+        <text x="285" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S2</text>
+        <text x="375" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S3</text>
+        <text x="465" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S4</text>
+        <text x="555" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S5</text>
+        <text x="645" y="185" fill="rgba(255,255,255,.55)" font-size="9" text-anchor="middle" font-family="Inter,sans-serif">S6</text>
+        <!-- Callout: Peak -->
+        <text x="555" y="13" fill="#E8572A" font-size="9" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700">PEAK 🔴</text>
+        <!-- Legend -->
+        <circle cx="560" cy="198" r="4" fill="#10B981"/>
+        <text x="567" y="201" fill="rgba(255,255,255,.55)" font-size="9" font-family="Inter,sans-serif">Approval</text>
+        <circle cx="610" cy="198" r="4" fill="#E8572A"/>
+        <text x="617" y="201" fill="rgba(255,255,255,.55)" font-size="9" font-family="Inter,sans-serif">Rejection</text>
+      </svg>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;">
+        <span style="font-size:11.5px;color:rgba(255,255,255,.5);">S0 Pre-Awareness &nbsp;·&nbsp; S1 Dream &nbsp;·&nbsp; S2 Reality Check &nbsp;·&nbsp; S3 Preparation &nbsp;·&nbsp; S4 Submission &nbsp;·&nbsp; S5 Wait Limbo &nbsp;·&nbsp; S6 Decision</span>
+      </div>
+    </div>
+
+    <!-- STAGE 0 -->
+    <div class="stage mt32">
+      <div class="stage-head s0-bg">
+        <div>
+          <div class="stage-num">Stage 0</div>
+          <h3>Pre-Awareness — "I just want to travel."</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:10%"></div></div>
+          <span class="anxiety-label">1/5 anxiety</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="g2">
+          <div>
+            <h4>Trigger</h4>
+            <ul class="bul mt8 text-sm">
+              <li>Sees Instagram/YouTube travel content ("Europe in April," "Dubai VLOG")</li>
+              <li>Friend/colleague returns from a trip and shares photos</li>
+              <li>Special occasion begins: anniversary, 30th birthday, family trip</li>
+              <li>Workplace WhatsApp group: "Anyone been to Vietnam?"</li>
+            </ul>
+            <h4 class="mt16">Emotional State</h4>
+            <p class="text-sm mt8"><strong>Pure excitement. Zero anxiety.</strong> This is the happiest moment in the entire journey. The visa hasn't entered the picture yet.</p>
+            <h4 class="mt16">Drop-off Risk</h4>
+            <p class="text-sm mt8" style="color:var(--green);font-weight:600;">LOW (2/10) — Still in dream mode.</p>
+          </div>
+          <div class="opp-block" style="align-self:start;">
+            <h4>🎯 Product Opportunity</h4>
+            <ul class="bul mt8 text-sm">
+              <li><strong>Awareness placement:</strong> Surface visa info naturally within destination content — "Planning Vietnam? Here's what you need including the visa (2 min)"</li>
+              <li><strong>Teachable moment:</strong> Many Indians don't know which countries require a visa until deep in planning</li>
+              <li>Entry point for the "Do I need a visa?" clarity tool</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 1 -->
+    <div class="stage">
+      <div class="stage-head s1-bg">
+        <div>
+          <div class="stage-num">Stage 1</div>
+          <h3>The Dream Phase — "Let me figure out how to get there."</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:25%"></div></div>
+          <span class="anxiety-label">1.5/5 anxiety</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="g2">
+          <div>
+            <h4>What They Do</h4>
+            <ul class="bul mt8 text-sm">
+              <li>Googles "India to [country] visa required"</li>
+              <li>Checks "is [country] visa-free for Indians?"</li>
+              <li>Looks up rough cost estimates</li>
+              <li>Tells family/partner about the plan</li>
+            </ul>
+            <h4 class="mt16">Top Misconceptions</h4>
+            <div class="table-wrap mt8">
+              <table>
+                <thead><tr><th>They Believe</th><th>Reality</th></tr></thead>
+                <tbody>
+                  <tr><td>"Dubai is visa-free for Indians"</td><td>eVisa required (₹4,500–7,000) unless you hold valid US/UK/Schengen</td></tr>
+                  <tr><td>"Schengen covers all of Europe"</td><td>UK, Ireland not included — separate visa</td></tr>
+                  <tr><td>"Visa on arrival = nothing to prepare"</td><td>Still need return ticket, hotel proof, cash</td></tr>
+                  <tr><td>"Vietnam is complicated"</td><td>Simplest: USD 25 eVisa, 1–3 days</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="opp-block" style="align-self:start;">
+            <h4>🎯 Product Opportunity</h4>
+            <ul class="bul mt8 text-sm">
+              <li><strong>Visa difficulty indicator:</strong> "Dubai: Easy 🟢 | Europe: Moderate 🟡 | US: Hard 🔴"</li>
+              <li><strong>Instant clarity:</strong> "As an Indian passport holder, here's exactly what you need for [destination]" — one screen, plain language</li>
+              <li><strong>Total cost estimator:</strong> visa fee + VFS fee + insurance = realistic expectation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 2 -->
+    <div class="stage">
+      <div class="stage-head s2-bg">
+        <div>
+          <div class="stage-num">Stage 2 · Critical Decision Point #1</div>
+          <h3>Reality Check — "Wait — I need HOW many documents?!"</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:55%"></div></div>
+          <span class="anxiety-label">3/5 anxiety</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <p class="text-sm italic" style="color:var(--slate);margin-bottom:16px;">This is where the dream slams into bureaucratic reality. The emotional tone of the journey shifts here.</p>
+        <div class="g2">
+          <div>
+            <h4>Top Questions at This Stage</h4>
+            <ul class="bul mt8 text-sm">
+              <li>"Do I need ALL of these? Can I skip some?"</li>
+              <li>"How much bank balance do I need? Is ₹2 lakh enough?"</li>
+              <li>"I haven't filed ITR this year — what do I do?"</li>
+              <li>"My company won't give me an NOC. Now what?"</li>
+              <li>"What is a cover letter? I've never written one."</li>
+              <li>"Do I need to buy real flights BEFORE the visa?"</li>
+              <li>"What's a dummy ticket? Where do I get one?"</li>
+            </ul>
+            <h4 class="mt16">The Decision: Agent vs. DIY</h4>
+            <p class="text-sm mt8">Many Indians decide to use a travel agent <em>here</em>. The document list feels unmanageable and the stakes (₹1.9L non-refundable) make the ₹15K–20K agent fee feel cheap.</p>
+            <p class="text-sm mt8" style="color:var(--coral);font-weight:600;">Drop-off risk: MODERATE (4/10). Some switch to Dubai/Vietnam/Thailand here.</p>
+          </div>
+          <div class="opp-block" style="align-self:start;">
+            <h4>🎯 Product Opportunity</h4>
+            <ul class="bul mt8 text-sm">
+              <li><strong>Progressive disclosure:</strong> Don't show 20 documents at once — "What type of traveler are you?" → personalized checklist</li>
+              <li><strong>Profile-based checklist:</strong> Salaried / Self-employed / Homemaker / Student — each gets a different list</li>
+              <li><strong>Cover letter generator:</strong> "Answer 5 questions → we generate your letter"</li>
+              <li><strong>Dummy ticket partner:</strong> Link directly to verified services</li>
+              <li><strong>Insurance one-click:</strong> "Get approved Schengen insurance in 2 min"</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 3 -->
+    <div class="stage">
+      <div class="stage-head s3-bg">
+        <div>
+          <div class="stage-num">Stage 3 · Critical Decision Point #2</div>
+          <h3>Pre-Application Prep — "Am I doing this right?"</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:85%"></div></div>
+          <span class="anxiety-label">4–4.5/5 anxiety</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <p class="text-sm italic" style="color:var(--slate);margin-bottom:16px;">High anxiety, paralysis loops. "The more I research, the more unsure I become." This is the second agent-escape trigger point. Drop-off risk: HIGH (6/10).</p>
+
+        <div class="substage">
+          <h4>3A · Which Country to Apply to? (Schengen-specific)</h4>
+          <p class="text-sm mt8">Most Indians don't know the rule: apply at the embassy of the country where you'll spend the most days. But the countries they most want to visit (France, Italy) have worst approval rates and longest appointment waits.</p>
+          <div class="warn-box">The community workaround: Apply through <strong>Iceland, Estonia, or Lithuania</strong> — 91–97% approval rates + same-day slots. Almost never discovered without Facebook/Reddit.</div>
+        </div>
+
+        <div class="substage">
+          <h4>3B · VFS Appointment Panic (Schengen)</h4>
+          <p class="text-sm mt8">Delhi Germany = 90-day wait. Italy = no slots at all. Black market: agents charge ₹15,000–25,000 just for the appointment slot. VFS Premium slots "always available" for ₹4,000–8,000 extra (de facto mandatory).</p>
+          <div class="quote"><div class="quote-text">"F5 refresh on VFS portal for hours. Set phone alarms for midnight slot-release. WhatsApp groups dedicated to slot tracking."</div><div class="quote-source">Documented user behavior, Tourist Helpline Facebook Group</div></div>
+        </div>
+
+        <div class="substage">
+          <h4>3C · Bank Balance Anxiety (All Schengen)</h4>
+          <p class="text-sm mt8">The single highest-volume question category across all research. "How much is enough?" has no definitive answer — which amplifies the anxiety.</p>
+          <div class="warn-box"><strong>The #1 self-sabotage:</strong> Lump-sum deposit just before applying. Embassy sees ₹50K/month for 3 months, then sudden ₹3L → instant red flag → rejection. Almost no one knows this until after rejection.</div>
+          <div class="table-wrap mt12">
+            <table>
+              <thead><tr><th>Country</th><th>Daily Requirement (2026)</th><th>~INR</th></tr></thead>
+              <tbody>
+                <tr><td>Italy</td><td>€120/day</td><td>₹10,800</td></tr>
+                <tr><td>France</td><td>€65/day</td><td>₹5,850</td></tr>
+                <tr><td>Germany</td><td>€45–50/day</td><td>₹4,050–4,500</td></tr>
+                <tr><td>Estonia</td><td>€30/day</td><td>₹2,700</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="substage">
+          <h4>3D · Cover Letter Paralysis</h4>
+          <p class="text-sm mt8">No official format exists. Indians don't write formal letters as part of work culture. Copy-paste templates circulate on WhatsApp — embassies detect them. The YouTube video "Schengen Visa Rejected due to this 1 Document" (the cover letter) has millions of views.</p>
+        </div>
+
+        <div class="substage">
+          <h4>3E · Travel Insurance Confusion</h4>
+          <p class="text-sm mt8">Must be from an approved Indian insurer (Bajaj Allianz, HDFC ERGO, ICICI Lombard, Tata AIG, Bharti AXA). Must cover entire Schengen zone + trip duration + minimum €30,000. Indians don't know this approved list exists.</p>
+        </div>
+
+        <div class="opp-block mt16">
+          <h4>🎯 Product Opportunities — Stage 3</h4>
+          <div class="g2 mt8">
+            <ul class="bul text-sm">
+              <li>Country selector: input itinerary → smart embassy recommendation (factoring approval rate + slot availability)</li>
+              <li>VFS slot notifier: "Alert me when Germany/Paris slots open in Mumbai"</li>
+              <li>Balance adequacy checker: destination + duration + travelers → "Your balance is sufficient / here's what you need"</li>
+            </ul>
+            <ul class="bul text-sm">
+              <li><strong>"Don't do this" warnings:</strong> big red alert for lump-sum deposit, mismatched dates, generic cover letter</li>
+              <li>AI cover letter generator: 5 questions → personalized letter in 60 seconds</li>
+              <li>One-click insurance: "Get Schengen-compliant insurance in 2 min" → partner integration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- STAGE 4 -->
+    <div class="stage">
+      <div class="stage-head s4-bg">
+        <div>
+          <div class="stage-num">Stage 4</div>
+          <h3>Submission — "I've done everything I can. I just want to hand this over."</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:55%"></div></div>
+          <span class="anxiety-label">3/5 anxiety</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="g2">
+          <div>
+            <h4>Two Submission Paths</h4>
+            <div class="substage mt8">
+              <h4>Path A — VFS Physical Submission (Schengen/UK)</h4>
+              <ul class="bul text-sm mt8">
+                <li>Attend VFS appointment (after weeks/months of waiting)</li>
+                <li>Bring physical documents (30–50 pages typical)</li>
+                <li>Biometrics: fingerprints + photo</li>
+                <li>Pay VFS service fee (₹2,000–4,000)</li>
+                <li><strong>Passport physically surrendered</strong> — major anxiety source</li>
+              </ul>
+              <div class="warn-box mt8">VFS counter staff (not embassy) can reject at counter for: wrong photo specs, missing self-attestation, name spelling mismatch → must rebook appointment = weeks more delay.</div>
+            </div>
+            <div class="substage mt8">
+              <h4>Path B — Digital / Scapia (UAE / Vietnam / Thailand)</h4>
+              <ul class="bul text-sm mt8">
+                <li>Upload documents on app → pay → submit</li>
+                <li><strong>Key CX pain:</strong> "System only allowed single PDF upload"</li>
+                <li>Photo confusion: "Unsure if selfie would be acceptable" (UAE)</li>
+                <li>Wrong date entered → can't edit → panic</li>
+                <li>Processing time promise mismatch begins <em>immediately</em></li>
+              </ul>
+            </div>
+          </div>
+          <div class="opp-block" style="align-self:start;">
+            <h4>🎯 Product Opportunity</h4>
+            <ul class="bul text-sm mt8">
+              <li><strong>Pre-submission checklist:</strong> review before clicking submit — catches common errors</li>
+              <li><strong>30-min edit window:</strong> allow corrections post-submission for key fields</li>
+              <li><strong>Realistic processing time:</strong> show range ("typically 3–7 days") not best-case</li>
+              <li><strong>Confirmation + next steps:</strong> "Here's what happens next and when you'll hear"</li>
+              <li><strong>VFS counter prep</strong> (Path A): "Verify before your appointment: photo specs, self-attestation, form version"</li>
+            </ul>
+            <div class="mt12 text-sm" style="color:var(--green);font-weight:600;">Drop-off risk LOW (2/10) — fees already paid, very few abandon post-submission.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 5 -->
+    <div class="stage">
+      <div class="stage-head s5-bg">
+        <div>
+          <div class="stage-num">Stage 5 · THE HIGHEST-ANXIETY STAGE</div>
+          <h3>Wait Limbo — "Is no news good news? Why isn't the status updating?"</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:100%"></div></div>
+          <span class="anxiety-label">5/5 anxiety 🔴</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="warn-box">This is the <strong>most underserved stage</strong> in every product. High stakes + zero control + no information = maximum distress. <strong>68% of all Scapia CX calls originate here.</strong></div>
+
+        <div class="g2 mt16">
+          <div>
+            <h4>The Checking Behavior</h4>
+            <p class="text-sm mt8">10–20 status checks per day is documented. Users set phone notifications, ask partners to check too ("Visa aayi kya?"), post in Facebook groups. Every check that returns "Under Process" is a new anxiety spike.</p>
+
+            <h4 class="mt16">Top 5 Pain Points (by volume)</h4>
+            <ol style="list-style:decimal;padding-left:20px;margin-top:10px;" class="text-sm">
+              <li style="margin-bottom:8px;"><strong>The Black Box (68% of CX calls):</strong> Status codes that don't change for 10–20 days. "Application Received → Under Process" with silence in between.</li>
+              <li style="margin-bottom:8px;"><strong>Processing Time Breach:</strong> "3-day UAE visa" → still pending day 7 with flight tomorrow night. Silence + breach = trust destruction.</li>
+              <li style="margin-bottom:8px;"><strong>Additional Docs — Unknown:</strong> Status showed "additional documents required" but user was never notified. Discovered only by calling.</li>
+              <li style="margin-bottom:8px;"><strong>Last-Minute Panic:</strong> "Flight is tonight and no visa update." 50+ CX summaries with "travel date approaching" language.</li>
+              <li style="margin-bottom:8px;"><strong>Social Comparison Loop:</strong> "My friend submitted 2 days after me and got approved. Mine still says Under Process. Does that mean mine is rejected?"</li>
+            </ol>
+          </div>
+          <div>
+            <h4>Real User Language from CX Calls</h4>
+            <div class="quote mt8"><div class="quote-text">"He is concerned about the delay and questions the accuracy of the advertised processing time."</div><div class="quote-source">Scapia CX summary, UAE application</div></div>
+            <div class="quote"><div class="quote-text">"Flight scheduled for tonight — no visa update."</div><div class="quote-source">Dhananjay, Scapia CX</div></div>
+            <div class="quote"><div class="quote-text">"Friends have already received their visas, he has not received any communication."</div><div class="quote-source">Bhavesh Bhandari, Scapia CX</div></div>
+            <div class="quote"><div class="quote-text">"This delay was preventing him from booking hotels and other travel arrangements."</div><div class="quote-source">Siddharth, Scapia CX</div></div>
+
+            <div class="opp-block mt16">
+              <h4>🎯 Highest-Value Product Opportunities</h4>
+              <ul class="bul text-sm mt8">
+                <li>Plain-language status feed: "Your docs are under review at UAE embassy" not "Under Process"</li>
+                <li>Expected decision date: "90% of UAE apps decided within 5 days — you're at Day 3"</li>
+                <li>Proactive delay alert: SMS + push + email if processing exceeds promised time</li>
+                <li>Additional docs — multi-channel immediate notification with plain-language explanation</li>
+                <li>"Too late" alert: warn at application time if travel date &lt; typical processing time</li>
+                <li>Human access for "travel in 24–48 hours" emergencies — not a bot</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 6A -->
+    <div class="stage">
+      <div class="stage-head s6a-bg">
+        <div>
+          <div class="stage-num">Stage 6A — Approval</div>
+          <h3>The Emotional Peak — "Oh my god. I'm actually going."</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:0%"></div></div>
+          <span class="anxiety-label">0/5 — Peak joy ✓</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <div class="g2">
+          <div>
+            <p class="text-sm">The joy is disproportionate to the event — because the anxiety was so high for so long. Users scream, call partners, screenshot the visa, post in Facebook groups ("APPROVED! 🥳 Here's everything I submitted — 200+ reactions").</p>
+            <h4 class="mt16">Post-Approval Confusions (common new questions)</h4>
+            <div class="table-wrap mt8">
+              <table>
+                <thead><tr><th>Their Question</th><th>The Answer</th></tr></thead>
+                <tbody>
+                  <tr><td>"My visa says valid from March 5 — can I enter on March 5?"</td><td>Yes, it's the first valid entry date.</td></tr>
+                  <tr><td>"I got 5 entries — does that mean 5 visits?"</td><td>No — enter/exit 5 times total.</td></tr>
+                  <tr><td>"My visa is valid 90 days — can I stay 90 days straight?"</td><td>NO — 90/180 rolling rule applies.</td></tr>
+                  <tr><td>"My friends' US visa = Dubai free. I got Schengen — does it work?"</td><td>YES — Schengen visa = Dubai VoA free.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="opp-block" style="align-self:start;">
+            <h4>🎯 The Most Wasted Moment in Visa UX</h4>
+            <p class="text-sm mt8">Every platform just says "Approved." The user is at peak positive emotion and maximum trust — and most products go silent.</p>
+            <ul class="bul text-sm mt12">
+              <li><strong>Approval celebration screen:</strong> Make it a moment. "You're going to Italy! 🎉"</li>
+              <li><strong>90/180 day calculator:</strong> Explain stay limits with their exact visa dates</li>
+              <li><strong>"Your Schengen unlocks Dubai free entry"</strong> — discovery + cross-sell</li>
+              <li><strong>Document vault:</strong> "Save for next time — we'll pre-fill your next application"</li>
+              <li><strong>Share prompt:</strong> "Help others — share your approval timeline (anonymized)"</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STAGE 6B -->
+    <div class="stage">
+      <div class="stage-head s6b-bg">
+        <div>
+          <div class="stage-num">Stage 6B — Rejection · Critical Decision Point #3</div>
+          <h3>The Lowest Point — "Why? I did everything right."</h3>
+        </div>
+        <div class="anxiety-row">
+          <div class="anxiety-bar-bg"><div class="anxiety-fill" style="width:100%"></div></div>
+          <span class="anxiety-label">5/5 negative ✗</span>
+        </div>
+      </div>
+      <div class="stage-body">
+        <p class="text-sm italic text-muted mb16">Confusion + shame + financial devastation. This is where most apps abandon users. It's also where trust can be built most deeply.</p>
+        <div class="g2">
+          <div>
+            <h4>Common EU Rejection Codes — Decoded</h4>
+            <div class="table-wrap mt8">
+              <table>
+                <thead><tr><th>EU Code (bureaucratic)</th><th>Plain Language</th></tr></thead>
+                <tbody>
+                  <tr><td>"Justification of purpose and conditions of stay were unreliable"</td><td>Your cover letter / itinerary didn't convince them</td></tr>
+                  <tr><td>"Intention to leave the territory before expiry could not be ascertained"</td><td>You didn't prove strong enough ties to India</td></tr>
+                  <tr><td>"Insufficient means of subsistence"</td><td>Bank balance / financial docs weren't convincing</td></tr>
+                  <tr><td>"Unable to verify authenticity of supporting documents"</td><td>A document looked fake or unverifiable</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="mt16">Top Post-Rejection Questions</h4>
+            <ul class="bul mt8 text-sm">
+              <li>"Can I reapply immediately? How long do I wait?"</li>
+              <li>"Do I HAVE to disclose this rejection?" (YES — mandatory)</li>
+              <li>"Will this rejection hurt my US/UK visa application?"</li>
+              <li>"I lost ₹3.5 lakh in non-refundable bookings — what can I do?"</li>
+            </ul>
+          </div>
+          <div class="opp-block" style="align-self:start;">
+            <h4>🎯 The Most Neglected Product Moment</h4>
+            <p class="text-sm mt8">165K Indian Schengen rejections/year. No product currently serves them well. This is a re-engagement gold mine.</p>
+            <ul class="bul text-sm mt12">
+              <li><strong>Rejection code decoder:</strong> Input code → plain-language explanation + top 3 things to fix</li>
+              <li><strong>Reapplication roadmap:</strong> Personalized checklist with gaps identified</li>
+              <li><strong>"Must disclose" guide:</strong> Exactly how to phrase prior rejection in next application</li>
+              <li><strong>Financial recovery:</strong> Insurance claim guide — "Does your policy cover visa rejection?"</li>
+              <li><strong>Rejection-to-approval stories:</strong> "37% of initially rejected applicants got approved on reapplication"</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cross-cutting patterns -->
+    <h3 class="mt40 mb16">6 Cross-Cutting Behavioral Patterns</h3>
+    <div class="g2">
+      <div class="card text-sm">
+        <h4 class="mb8">1 · The Peer Knowledge Loop</h4>
+        <p>Every approval/rejection post on Facebook gets 100–500 responses. The community IS the product for most Indians. Real success comes from tapping into peer trust, not fighting it.</p>
+      </div>
+      <div class="card text-sm">
+        <h4 class="mb8">2 · The Agent Escape Valve</h4>
+        <p>At any moment of high friction (no VFS slots, cover letter paralysis, rejection), users consider going to an agent. The product must remove friction faster than agents become attractive.</p>
+      </div>
+      <div class="card text-sm">
+        <h4 class="mb8">3 · The "Too Late" Application</h4>
+        <p>Many users apply 3–5 days before travel for visas that take 7+ days. This is a product design problem — insufficient friction at application time when the timeline is impossible.</p>
+      </div>
+      <div class="card text-sm">
+        <h4 class="mb8">4 · The Financial Preparation Mistake</h4>
+        <p>Top self-sabotage: lump-sum deposit before applying. A product that teaches this rule BEFORE Stage 3 could prevent thousands of rejections.</p>
+      </div>
+      <div class="card text-sm">
+        <h4 class="mb8">5 · The Repeat Checker</h4>
+        <p>10–20 status checks/day is normal. A proactive "nothing new yet — we'll tell you when there is" message every 24 hours would dramatically reduce this compulsive behavior.</p>
+      </div>
+      <div class="card text-sm">
+        <h4 class="mb8">6 · The Aspiration-Anxiety Tension</h4>
+        <p>The trip is a dream. The visa process is a nightmare. Every product decision must balance the aspirational ("You're going to Europe!") with the pragmatic ("Here's exactly what you need").</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     04 · WHAT THEY ASK — QUESTION BANK
+     ============================================================ -->
+<section class="section section-alt" id="questions">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">04 · What They Ask</div>
+      <h2>182 real questions — mapped, sourced, and prioritized</h2>
+      <div class="divider"></div>
+      <p>Every question Indians actually ask, collected from live Facebook posts, CX call summaries, Google PAA data, Reddit, and Quora. Organized by journey stage and destination.</p>
+    </div>
+
+    <div class="tldr">
+      <div class="tldr-head">Priority Signal Key</div>
+      <ul>
+        <li><span class="badge p0">🔴 P0</span> Appears in CX calls + Facebook + Google simultaneously — extremely high volume, blocks decisions</li>
+        <li><span class="badge p1">🟠 P1</span> High volume in 2+ sources — important but lower anxiety</li>
+        <li><span class="badge p2">⚪ P2</span> Specific segments — lower volume but worth addressing</li>
+      </ul>
+    </div>
+
+    <!-- TOP 20 -->
+    <h3 class="mt32 mb16">Top 20 Questions to Answer First</h3>
+    <p class="text-sm text-muted mb16">Ranked by combined urgency + volume + platform relevance. Answer these and you eliminate the bulk of CX call volume.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>The Question</th><th>Product Solution</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td class="fw700">1</td><td>"Where is my visa? It's been [X] days."</td><td>Status explainer + proactive update system</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">2</td><td>"How much bank balance do I need?"</td><td>Balance calculator by destination</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">3</td><td>"My visa will be late — I travel soon. What do I do?"</td><td>Emergency protocol + escalation flow</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">4</td><td>"I entered wrong information — can I edit my application?"</td><td>30-min edit window + self-service cancel</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">5</td><td>"Should I put extra money in my account before applying?"</td><td>The #1 self-sabotage warning — prominent, early</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">6</td><td>"Which Schengen country should I apply through?"</td><td>Country selector tool (approval rate + slots)</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">7</td><td>"There are no VFS appointment slots — what do I do?"</td><td>Slot tracker + alert notification feature</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">8</td><td>"Do I need a cover letter? What do I write?"</td><td>AI cover letter generator</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">9</td><td>"Do I need real flights? What's a dummy ticket?"</td><td>Dummy ticket explainer + verified partner</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">10</td><td>"Will I get a refund if my visa is rejected?"</td><td>Clear refund policy — first screen, not buried</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">11</td><td>"What does 'Under Process / reviewing documents' status mean?"</td><td>Status decoder — plain language explanation</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">12</td><td>"I got rejected — what did I do wrong? What does this code mean?"</td><td>Rejection decoder + reapplication roadmap</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">13</td><td>"Is Dubai visa-free for Indians?"</td><td>Destination clarity — biggest misconception</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">14</td><td>"My Vietnam visa was issued — do I need to print it?"</td><td>Print-required warning at approval</td><td><span class="badge p0">P0</span></td></tr>
+          <tr><td class="fw700">15</td><td>"What is the 90/180 day rule?"</td><td>Schengen stay calculator</td><td><span class="badge p1">P1</span></td></tr>
+          <tr><td class="fw700">16</td><td>"Can I reapply immediately after rejection? Must I declare it?"</td><td>Reapplication guide</td><td><span class="badge p1">P1</span></td></tr>
+          <tr><td class="fw700">17</td><td>"Which insurance is approved for Schengen?"</td><td>Insurance partner + approved list</td><td><span class="badge p1">P1</span></td></tr>
+          <tr><td class="fw700">18</td><td>"I haven't filed ITR — can I still apply?"</td><td>ITR alternatives guide</td><td><span class="badge p1">P1</span></td></tr>
+          <tr><td class="fw700">19</td><td>"My company won't give me an NOC — what do I do?"</td><td>NOC workaround guide</td><td><span class="badge p1">P1</span></td></tr>
+          <tr><td class="fw700">20</td><td>"Some of my group got approved, others didn't — what happens?"</td><td>Partial approval guide</td><td><span class="badge p1">P1</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- HEAT MAP -->
+    <h3 class="mt40 mb16">Question Frequency Heat Map — by Category</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Question Category</th><th>Facebook</th><th>CX Calls</th><th>Google</th><th>Reddit</th><th>Priority</th></tr>
+        </thead>
+        <tbody>
+          <tr class="h4"><td><strong>Bank balance adequacy</strong></td><td>████</td><td>██</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Status / "Where is my visa"</strong></td><td>████</td><td>████</td><td>████</td><td>██</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Cover letter help</strong></td><td>████</td><td>█</td><td>████</td><td>██</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Processing time / delays</strong></td><td>████</td><td>████</td><td>████</td><td>██</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Which Schengen country</strong></td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>VFS no slots</strong></td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Rejection decoder</strong></td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Dummy tickets</strong></td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h4"><td><strong>Refund if rejected</strong></td><td>████</td><td>████</td><td>██</td><td>██</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h3"><td><strong>90/180 day Schengen rule</strong></td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h3"><td><strong>Cancel/edit form (Scapia)</strong></td><td>─</td><td>████</td><td>─</td><td>─</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h3"><td><strong>NOC from company</strong></td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h3"><td><strong>Insurance for Schengen</strong></td><td>████</td><td>─</td><td>████</td><td>██</td><td><span class="badge p0">P0</span></td></tr>
+          <tr class="h2"><td>Agent vs. DIY</td><td>████</td><td>████</td><td>████</td><td>████</td><td><span class="badge p1">P1</span></td></tr>
+          <tr class="h2"><td>ITR not filed / incomplete</td><td>████</td><td>─</td><td>████</td><td>████</td><td><span class="badge p1">P1</span></td></tr>
+          <tr class="h1"><td>Japan photo size</td><td>████</td><td>─</td><td>██</td><td>─</td><td><span class="badge p2">P2</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Full question bank — by section, in accordions -->
+    <h3 class="mt40 mb8">Full Question Bank — All 182 Questions</h3>
+    <p class="text-sm text-muted mb16">Click any section to expand. All questions verified from real sources (CX calls, Facebook, Google, Reddit).</p>
+
+    <details>
+      <summary>
+        <span>Section 1 · Destination Awareness &amp; Cost (Q1–Q13) — Pre-decision questions</span>
+        <span class="badge p0" style="margin-left:auto;">8 🔴 P0</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q1</td><td>"Do I need a visa to go to [country]?"</td><td><span class="badge p0">P0</span></td><td>Google, Facebook</td></tr>
+              <tr><td>Q2</td><td>"Is [country] visa-free for Indians?"</td><td><span class="badge p0">P0</span></td><td>Google top search</td></tr>
+              <tr><td>Q3</td><td>"How easy is it to get a [country] visa for Indians?"</td><td><span class="badge p0">P0</span></td><td>Google PAA, forums</td></tr>
+              <tr><td>Q4</td><td>"What's the rejection rate for Indians for [country] visa?"</td><td><span class="badge p1">P1</span></td><td>Reddit, Google SERP</td></tr>
+              <tr><td>Q5</td><td>"Which countries can Indians visit visa-free?"</td><td><span class="badge p2">P2</span></td><td>Google, Quora</td></tr>
+              <tr><td>Q6</td><td>"Which countries are easiest for Indians to get a visa for?"</td><td><span class="badge p2">P2</span></td><td>Reddit, Facebook</td></tr>
+              <tr><td>Q7</td><td>"Does my Schengen visa let me visit Dubai without another visa?"</td><td><span class="badge p2">P2</span></td><td>Facebook, forums</td></tr>
+              <tr><td>Q8</td><td>"Does my US visa let me visit other countries without visa?"</td><td><span class="badge p2">P2</span></td><td>Quora, Reddit</td></tr>
+              <tr><td>Q9</td><td>"How much does a [country] visa cost in total (not just the fee)?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Google</td></tr>
+              <tr><td>Q10</td><td>"Is the visa fee refundable if rejected?"</td><td><span class="badge p0">P0</span></td><td>Facebook viral post, CX calls</td></tr>
+              <tr><td>Q11</td><td>"How much will the entire visa process cost?"</td><td><span class="badge p1">P1</span></td><td>Google SERP, forums</td></tr>
+              <tr><td>Q12</td><td>"What are the hidden charges in the Schengen visa process?"</td><td><span class="badge p1">P1</span></td><td>Reddit, Facebook</td></tr>
+              <tr><td>Q13</td><td>"Is VFS fee refundable?"</td><td><span class="badge p2">P2</span></td><td>Facebook, Google</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span>Section 2 · Document Preparation (Q14–Q74) — The #1 anxiety source</span>
+        <span class="badge p0" style="margin-left:auto;">20+ 🔴 P0</span>
+      </summary>
+      <div class="det-body">
+        <h4 class="mb8" style="color:var(--coral);">2.1 Bank Balance / Financial Proof — HIGHEST VOLUME CATEGORY</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q14</td><td>"How much bank balance is needed for [country] visa?"</td><td><span class="badge p0">P0</span></td><td>Google #1 PAA, Facebook, Reddit (57 answers)</td></tr>
+              <tr><td>Q15</td><td>"Is ₹2 lakh in my account enough for 15 days Europe?"</td><td><span class="badge p0">P0</span></td><td>Facebook (multiple), Reddit</td></tr>
+              <tr><td>Q16</td><td>"Should I top up / put extra money in my account before applying?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit — most common self-sabotage question</td></tr>
+              <tr><td>Q17</td><td>"I have mutual funds / FDs / property — do those count for the visa?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Quora, Reddit</td></tr>
+              <tr><td>Q18</td><td>"My balance dipped below ₹1 lakh for a few days — will that hurt me?"</td><td><span class="badge p0">P0</span></td><td>Facebook direct post</td></tr>
+              <tr><td>Q19</td><td>"We're 3/4 people — does everyone need to show funds or just the main applicant?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Quora</td></tr>
+              <tr><td>Q20</td><td>"My salary is good but savings are low — is that okay?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+              <tr><td>Q21</td><td>"I'm self-employed — can I use my business account funds?"</td><td><span class="badge p1">P1</span></td><td>Facebook direct post, Reddit</td></tr>
+              <tr><td>Q22</td><td>"How much bank balance for Switzerland for 3 people for 6 days?"</td><td><span class="badge p2">P2</span></td><td>Facebook direct post</td></tr>
+              <tr><td>Q23</td><td>"How many months of bank statements do I need to show?"</td><td><span class="badge p1">P1</span></td><td>Facebook direct post</td></tr>
+              <tr><td>Q24</td><td>"Do my bank statements need to be signed / stamped by the bank?"</td><td><span class="badge p1">P1</span></td><td>Facebook direct post</td></tr>
+              <tr><td>Q25</td><td>"What daily amount should I show for [country] visa?"</td><td><span class="badge p1">P1</span></td><td>Google SERP, Reddit</td></tr>
+              <tr><td>Q26</td><td>"My account shows lots of UPI transactions to Zomato/Swiggy — will that look bad?"</td><td><span class="badge p2">P2</span></td><td>Reddit, Quora</td></tr>
+              <tr><td>Q27</td><td>"Can I submit FD receipts instead of liquid bank balance?"</td><td><span class="badge p1">P1</span></td><td>Facebook direct post</td></tr>
+              <tr><td>Q28</td><td>"What if my bank statement shows a sudden large deposit?"</td><td><span class="badge p0">P0</span></td><td>Reddit, forums — critical misconception</td></tr>
+              <tr><td>Q29</td><td>"My income is informal (freelance/cash) — how do I show finances?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4 class="mt20 mb8">2.2 ITR &amp; Employment Documents</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q30</td><td>"I haven't filed ITR — can I still apply for a Schengen visa?"</td><td><span class="badge p0">P0</span></td><td>Google, Facebook, forums</td></tr>
+              <tr><td>Q31</td><td>"How many years of ITR do I need? 1 year or 3 years?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+              <tr><td>Q32</td><td>"My ITR shows less income than I actually earn — what do I do?"</td><td><span class="badge p1">P1</span></td><td>Reddit, Quora</td></tr>
+              <tr><td>Q33</td><td>"My company won't give me an NOC letter — what do I do?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit, Quora — very high volume</td></tr>
+              <tr><td>Q34</td><td>"Is an employment letter enough or do I need a separate NOC?"</td><td><span class="badge p2">P2</span></td><td>Facebook, forums</td></tr>
+              <tr><td>Q35</td><td>"I'm a freelancer / gig worker — what do I show as employment proof?"</td><td><span class="badge p1">P1</span></td><td>Reddit, Quora</td></tr>
+              <tr><td>Q36</td><td>"I recently changed jobs — will that affect my visa?"</td><td><span class="badge p2">P2</span></td><td>Reddit, Facebook</td></tr>
+              <tr><td>Q37</td><td>"I'm between jobs (career break) — what do I submit?"</td><td><span class="badge p1">P1</span></td><td>Reddit, Quora</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4 class="mt20 mb8">2.3 Cover Letter</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q38</td><td>"Do I need a cover letter for a [country] visa?"</td><td><span class="badge p0">P0</span></td><td>Facebook (multiple posts), Google</td></tr>
+              <tr><td>Q39</td><td>"What do I write in a Schengen visa cover letter?"</td><td><span class="badge p0">P0</span></td><td>Facebook — multiple posts daily asking for review</td></tr>
+              <tr><td>Q40</td><td>"Can I use a template I found online for the cover letter?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+              <tr><td>Q41</td><td>"How long should the cover letter be?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Quora</td></tr>
+              <tr><td>Q42</td><td>"Should the cover letter be typed or handwritten?"</td><td><span class="badge p2">P2</span></td><td>Facebook, forums</td></tr>
+              <tr><td>Q43</td><td>"What should I write in the cover letter if I was previously rejected?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit — critical edge case</td></tr>
+              <tr><td>Q44</td><td>"Is a cover letter required for UK visa?"</td><td><span class="badge p1">P1</span></td><td>Facebook direct post</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4 class="mt20 mb8">2.4–2.8 Insurance / Dummy Tickets / Property / Self-Employed / Document Formats</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q45</td><td>"Which travel insurance company is approved for Schengen visa from India?"</td><td><span class="badge p0">P0</span></td><td>Google PAA, Facebook, forums</td></tr>
+              <tr><td>Q46</td><td>"What's the minimum coverage required for Schengen insurance?"</td><td><span class="badge p1">P1</span></td><td>Google, VFS FAQ</td></tr>
+              <tr><td>Q47</td><td>"Is my existing health insurance good enough for Schengen?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+              <tr><td>Q48</td><td>"If my visa gets rejected, do I get the insurance premium back?"</td><td><span class="badge p1">P1</span></td><td>Facebook, CX calls</td></tr>
+              <tr><td>Q51</td><td>"Do I need to buy real flight tickets before applying for a Schengen visa?"</td><td><span class="badge p0">P0</span></td><td>Google, Facebook — very high volume</td></tr>
+              <tr><td>Q52</td><td>"What is a dummy ticket and how do I get one?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit, Quora</td></tr>
+              <tr><td>Q53</td><td>"Where do I get a verified dummy ticket with real PNR?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+              <tr><td>Q57</td><td>"If my visa gets rejected, can I get a refund on my flight tickets?"</td><td><span class="badge p0">P0</span></td><td>Facebook, CX calls</td></tr>
+              <tr><td>Q58</td><td>"I'm renting — I don't own property. What do I submit for 'ties to India'?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit — extremely common</td></tr>
+              <tr><td>Q63</td><td>"I'm self-employed — what documents do I submit instead of salary slips?"</td><td><span class="badge p0">P0</span></td><td>Facebook direct post, Google, Reddit</td></tr>
+              <tr><td>Q67</td><td>"Do I submit original documents or photocopies for VFS?"</td><td><span class="badge p1">P1</span></td><td>Google, Facebook</td></tr>
+              <tr><td>Q68</td><td>"Do my documents need to be self-attested? How do I self-attest?"</td><td><span class="badge p1">P1</span></td><td>Facebook, forums</td></tr>
+              <tr><td>Q73</td><td>"No last name on my passport — how do I fill the application?"</td><td><span class="badge p1">P1</span></td><td>Scapia CX calls (multiple)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span>Section 3 · Process &amp; Logistics (Q75–Q114) — VFS, timelines, status, platform</span>
+        <span class="badge p0" style="margin-left:auto;">12 🔴 P0</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q75</td><td>"Which country should I apply to for Schengen visa?"</td><td><span class="badge p0">P0</span></td><td>Google #1 PAA, Facebook — most asked Schengen Q</td></tr>
+              <tr><td>Q77</td><td>"Which Schengen country is easiest / highest approval rate for Indians?"</td><td><span class="badge p0">P0</span></td><td>Reddit, Facebook, Google</td></tr>
+              <tr><td>Q79</td><td>"Which Schengen countries have available appointment slots right now?"</td><td><span class="badge p0">P0</span></td><td>Facebook (live, constant) — real-time demand</td></tr>
+              <tr><td>Q80</td><td>"There are no VFS appointment slots — what do I do?"</td><td><span class="badge p0">P0</span></td><td>Facebook — highest volume complaint, constant</td></tr>
+              <tr><td>Q81</td><td>"When do new VFS slots open? What time? What day?"</td><td><span class="badge p0">P0</span></td><td>Facebook — asked and answered hundreds of times</td></tr>
+              <tr><td>Q85</td><td>"Is it true agents can get VFS appointments faster?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Reddit</td></tr>
+              <tr><td>Q88</td><td>"How long does a [country] visa take to process?"</td><td><span class="badge p0">P0</span></td><td>Google PAA, CX calls, Facebook</td></tr>
+              <tr><td>Q90</td><td>"It's been [X] days — the status still says 'Under Process' — is that normal?"</td><td><span class="badge p0">P0</span></td><td>Facebook (constant), CX calls (68% of volume)</td></tr>
+              <tr><td>Q91</td><td>"My visa is taking longer than promised — what do I do?"</td><td><span class="badge p0">P0</span></td><td>Scapia CX — biggest theme, 68% of calls</td></tr>
+              <tr><td>Q97</td><td>"What does 'Application Received / Under Process / Decision Made' mean?"</td><td><span class="badge p0">P0</span></td><td>Facebook — constant, CX calls</td></tr>
+              <tr><td>Q98</td><td>"My Scapia status shows 'reviewing documents, takes 1-2 days' for 7 days — is something wrong?"</td><td><span class="badge p0">P0</span></td><td>Scapia CX calls — #1 complaint</td></tr>
+              <tr><td>Q99</td><td>"I received a notification saying 'additional documents required' — what does that mean?"</td><td><span class="badge p0">P0</span></td><td>Scapia CX calls Theme 3</td></tr>
+              <tr><td>Q103</td><td>"Should I use an agent for my Schengen visa application?"</td><td><span class="badge p0">P0</span></td><td>Google, Facebook, Reddit</td></tr>
+              <tr><td>Q109</td><td>"I entered the wrong travel date on my application — can I edit/cancel?"</td><td><span class="badge p0">P0</span></td><td>Scapia CX calls (multiple instances)</td></tr>
+              <tr><td>Q111</td><td>"Can I cancel my Scapia visa application and get a refund?"</td><td><span class="badge p0">P0</span></td><td>Scapia CX calls (~97 calls)</td></tr>
+              <tr><td>Q112</td><td>"Will I get a refund if my visa gets rejected?"</td><td><span class="badge p0">P0</span></td><td>Scapia CX calls Theme 6</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span>Section 4 · Destination-Specific (Q115–Q157) — UAE, Schengen, US, UK, Vietnam, Japan, Canada</span>
+        <span class="badge p1" style="margin-left:auto;">Multi-destination</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Destination</th><th>Priority</th></tr></thead>
+            <tbody>
+              <tr><td>Q115</td><td>"Do Indians need a visa for Dubai?"</td><td>UAE</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q116</td><td>"Is Dubai visa-free for Indians?" (most common misconception)</td><td>UAE</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q117</td><td>"How long does a Dubai / UAE visa take?"</td><td>UAE</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q119</td><td>"My Dubai visa status hasn't updated in 4 days — what's happening?"</td><td>UAE</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q120</td><td>"I travel in 36 hours / tonight and still no UAE visa — what do I do?"</td><td>UAE</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q123</td><td>"How much bank balance do I need for Schengen visa from India?"</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q124</td><td>"Which is the best Schengen country for Indians to apply through?"</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q125</td><td>"What is the 90/180 day Schengen rule? I thought it was 90 days per year."</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q130</td><td>"How do I write a cover letter for Schengen visa?"</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q131</td><td>"Which Schengen country has the fastest VFS appointment in [city]?"</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q132</td><td>"What does 'intention to leave territory could not be ascertained' mean?"</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q134</td><td>"Should I disclose my previous Schengen rejection when applying again?"</td><td>Schengen</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q135</td><td>"What questions do they ask in the US visa interview?"</td><td>US</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q136</td><td>"I have a girlfriend/boyfriend in the US — should I mention it in the interview?"</td><td>US</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q143</td><td>"How many months of bank statements for UK visa?"</td><td>UK</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q148</td><td>"My Vietnam eVisa was issued — do I need to print it?"</td><td>Vietnam</td><td><span class="badge p0">P0</span></td></tr>
+              <tr><td>Q153</td><td>"My studio gave me 35×45mm photos for Japan visa — will they accept?"</td><td>Japan</td><td><span class="badge p0">P0</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span>Section 5 · Rejection &amp; Post-Rejection (Q158–Q169)</span>
+        <span class="badge p0" style="margin-left:auto;">All 🔴 P0</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q158</td><td>"What are the most common reasons Indians get rejected for [country] visa?"</td><td><span class="badge p0">P0</span></td><td>Google PAA, Facebook, Reddit</td></tr>
+              <tr><td>Q159</td><td>"My [country] visa was rejected — what do I do now?"</td><td><span class="badge p0">P0</span></td><td>Facebook (multiple rejection posts), Reddit</td></tr>
+              <tr><td>Q160</td><td>"What does '[EU rejection code]' mean in plain language?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit — very high volume post-rejection</td></tr>
+              <tr><td>Q161</td><td>"Can I reapply immediately after rejection?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit, Google</td></tr>
+              <tr><td>Q162</td><td>"Do I have to declare my previous visa rejection in my next application?"</td><td><span class="badge p0">P0</span></td><td>Facebook, Reddit — answer is YES, mandatory</td></tr>
+              <tr><td>Q163</td><td>"Will a Schengen rejection affect my US / UK / Canada visa application?"</td><td><span class="badge p1">P1</span></td><td>Reddit, Quora</td></tr>
+              <tr><td>Q164</td><td>"I got rejected despite doing everything right — what did I do wrong?"</td><td><span class="badge p0">P0</span></td><td>Facebook — emotionally loaded, high volume</td></tr>
+              <tr><td>Q165</td><td>"Can I appeal a Schengen visa rejection? How does it work?"</td><td><span class="badge p1">P1</span></td><td>Google, Facebook</td></tr>
+              <tr><td>Q167</td><td>"I lost ₹3 lakh in non-refundable bookings after rejection — what recourse do I have?"</td><td><span class="badge p1">P1</span></td><td>Facebook, Google</td></tr>
+              <tr><td>Q168</td><td>"Does travel insurance cover visa rejection? How do I claim?"</td><td><span class="badge p1">P1</span></td><td>Facebook, forums</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>
+        <span>Section 6 &amp; 7 · Post-Approval + Family / Group Applications (Q170–Q182)</span>
+        <span class="badge p1" style="margin-left:auto;">Mix P0/P1</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Question</th><th>Priority</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr><td>Q171</td><td>"What is the 90/180 day rule? Does my visa validity reset?"</td><td><span class="badge p0">P0</span></td><td>Facebook — widespread confusion</td></tr>
+              <tr><td>Q174</td><td>"My Schengen visa is valid — can I visit Dubai without a UAE visa?"</td><td><span class="badge p1">P1</span></td><td>Facebook, forums — popular discovery</td></tr>
+              <tr><td>Q176</td><td>"I have a Schengen visa but I'm scared they won't let me in at the airport"</td><td><span class="badge p1">P1</span></td><td>Facebook — post-approval anxiety persists</td></tr>
+              <tr><td>Q177</td><td>"Does my wife / child need to show separate bank statements?"</td><td><span class="badge p0">P0</span></td><td>Facebook, CX calls</td></tr>
+              <tr><td>Q178</td><td>"How do I apply for my child's visa? What school documents do I need?"</td><td><span class="badge p1">P1</span></td><td>Facebook direct — school NOC, school ID</td></tr>
+              <tr><td>Q179</td><td>"Only some of our group's visas got approved — what happens to the rest?"</td><td><span class="badge p1">P1</span></td><td>Scapia CX calls (3 of 5 approved in group)</td></tr>
+              <tr><td>Q180</td><td>"My father's name isn't on my passport — how do I fill the single parent section?"</td><td><span class="badge p1">P1</span></td><td>Scapia CX calls</td></tr>
+              <tr><td>Q182</td><td>"I have no last name on my passport — how do I fill the visa form?"</td><td><span class="badge p1">P1</span></td><td>Scapia CX calls (multiple)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     05 · WHAT'S BROKEN — PAIN-POINT-TO-FEATURE MAP
+     ============================================================ -->
+<section class="section" id="broken">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">05 · What's Broken</div>
+      <h2>11 pain clusters — mapped to features</h2>
+      <div class="divider"></div>
+      <p>Every friction point identified from real research, ranked by emotional intensity and call volume, mapped directly to product features. This is the bridge between user pain and engineering roadmap.</p>
+    </div>
+
+    <div class="tldr">
+      <div class="tldr-head">TL;DR — Priority Framework</div>
+      <ul>
+        <li><span class="badge p0">P0 Critical</span> — Directly causes abandonment, cancellation, or churn. Fix first.</li>
+        <li><span class="badge p1">P1 High</span> — Causes significant friction or anxiety. Fix in sprint 2.</li>
+        <li><span class="badge p2">P2 Medium</span> — Important for delight and trust. Roadmap item.</li>
+        <li><strong>Impact areas:</strong> CX Deflection (reduces call volume), Retention (prevents churn), Trust (builds confidence), NPS (drives recommendations), Conversion (prevents drop-off)</li>
+      </ul>
+    </div>
+
+    <!-- CLUSTER A -->
+    <div class="pain-cluster mt32">
+      <div class="pain-cluster-head">
+        <div class="eyebrow" style="color:rgba(255,255,255,.5);">Cluster A · 68% of all CX calls</div>
+        <h3>The Status Opacity Crisis — "Where is my visa? What's happening?"</h3>
+        <div class="pain-meta">The dominant pain across every research source. Affects both Schengen (VFS) and Scapia (digital) applicants.</div>
+      </div>
+      <div class="pain-cluster-body">
+        <details open>
+          <summary>A1 · "I have no idea what's happening with my application" <span class="badge p0" style="margin-left:auto;">P0 · 1,468/2,148 CX calls</span></summary>
+          <div class="det-body">
+            <div class="quote mb16"><div class="quote-text">"It's a black box. No communication at all. Something must be happening, right?"</div><div class="quote-source">Exact user language, Scapia CX calls</div></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Impact</th><th>Effort</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Real-Time Plain-Language Status Feed</strong></td><td>Replace status codes with conversational updates: "Your documents are being reviewed by UAE embassy. Typically 2–3 more days."</td><td><span class="badge p0">P0</span></td><td>CX ↓, Retention, NPS</td><td><span class="eff eff-md">Medium</span></td></tr>
+                  <tr><td><strong>Journey Progress Bar</strong></td><td>Visual "Stage X of 5" for every visa type — current stage, completed, next, estimated time</td><td><span class="badge p0">P0</span></td><td>Retention, Trust</td><td><span class="eff eff-md">Medium</span></td></tr>
+                  <tr><td><strong>Status Change Push + SMS + Email</strong></td><td>Immediate multi-channel notification the moment status changes. Eliminate the 10x/day checking.</td><td><span class="badge p0">P0</span></td><td>CX ↓, NPS</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td><strong>Expected Decision Date</strong></td><td>Data-driven: "90% of UAE applications decided within 5 days. You're at Day 3."</td><td><span class="badge p0">P0</span></td><td>Anxiety ↓, CX ↓</td><td><span class="eff eff-md">Medium</span></td></tr>
+                  <tr><td><strong>"We're On It" Daily Reassurance</strong></td><td>If no status change in 24 hrs: auto-send "No update today — this is normal. We'll notify you the moment something changes."</td><td><span class="badge p1">P1</span></td><td>Retention, NPS</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td><strong>Status Tap-to-Explain</strong></td><td>Tap on "Under Process" → "This means your documents are with the embassy. You don't need to do anything."</td><td><span class="badge p0">P0</span></td><td>CX ↓, Trust</td><td><span class="eff eff-lo">Low</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="info-box mt12"><strong>CX Deflection Math:</strong> If these features reduce status inquiry calls by 50%, that's 734 fewer calls/month at current volume.</div>
+          </div>
+        </details>
+        <details>
+          <summary>A2 · "Processing time promised X days — it's been 2X days, no one told me" <span class="badge p0" style="margin-left:auto;">P0 · 100+ CX calls</span></summary>
+          <div class="det-body">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Proactive Delay Alert</strong></td><td>If application exceeds typical processing time → proactively SMS + push + email: "Your application is taking a bit longer. Here's why and what we're doing."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td><strong>Honest Processing Time Display</strong></td><td>Show range, not best-case: "Typically 3–7 days" not "3 days." Include peak-season caveat.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td><strong>Escalation Path for Delays</strong></td><td>After X% over promised time → auto-escalate to human agent + notify customer they've been escalated</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>A3 · "I found out about 'additional documents' only when I called" <span class="badge p0" style="margin-left:auto;">P0 · 106 CX calls</span></summary>
+          <div class="det-body">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Multi-Channel Additional Docs Notification</strong></td><td>SMS + Push + Email + In-app banner simultaneously. Never rely on single channel.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td><strong>Plain-Language Additional Doc Explanation</strong></td><td>What is needed + why + how to upload. Not just "upload X." Include example image.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td><strong>Jargon Translation</strong></td><td>"External passport cover page" / "Azari copy" → plain language with example photo of what to upload</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- CLUSTER B -->
+    <div class="pain-cluster">
+      <div class="pain-cluster-head">
+        <div class="eyebrow" style="color:rgba(255,255,255,.5);">Cluster B · 50+ CX calls with "flight tonight" language</div>
+        <h3>The "Too Late" Application Crisis — "My flight is in 36 hours and I have no visa."</h3>
+      </div>
+      <div class="pain-cluster-body">
+        <div class="det-body" style="padding:20px;">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+              <tbody>
+                <tr><td><strong>"Too Close to Travel" Hard Warning</strong></td><td>At checkout: if travel date &lt; (typical processing time + 3 days buffer) → HARD BLOCK: "Your travel date is [X]. This visa typically takes [Y] days. Applying now risks not receiving it in time."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                <tr><td><strong>"How Long Will This Take?" Upfront Calculator</strong></td><td>Before starting application: "When are you traveling?" → "This destination takes X days. Apply by [date] to ensure on-time delivery."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                <tr><td><strong>Passport Expiry Check</strong></td><td>At checkout: flag if passport expires within 6 months of travel. Prevents denied boarding post-approval.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+                <tr><td><strong>Crisis Escalation Flow</strong></td><td>If application is &lt;48 hours from travel: dedicated emergency track. Human agent assigned, not bot.</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+                <tr><td><strong>Pre-Travel Destination Checklist</strong></td><td>72/48/24 hours before travel: push with destination-specific requirements. "Vietnam tomorrow? Print your eVisa. Carry return ticket."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLUSTERS C, D in accordion -->
+    <details class="pain-cluster" style="border-radius:var(--rad-lg);">
+      <summary style="background:var(--navy);color:#fff;border-radius:var(--rad-lg);">
+        <div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Cluster C · ~22+ CX calls (Theme 5)</div>
+          <span style="color:#fff;font-size:16px;">Form &amp; Document Errors — "I entered the wrong date and now I'm panicking."</span>
+        </div>
+        <span class="badge p0">P0</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>30-Minute Edit Window</strong></td><td>After submission: allow editing key fields (travel date, traveler details) within 30–60 min. Show countdown timer.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Pre-Submission Review Screen</strong></td><td>Before final submit: full review with large "Change this" links. Visual layout makes errors obvious.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>"Confirm Your Travel Dates" Double-Check</strong></td><td>Dedicated confirmation step for travel dates with day-of-week + days-until-travel shown. "This is the most common error."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>In-App Document Guide with Examples</strong></td><td>Each document slot: description + example image + accepted formats + what NOT to upload</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Smart Multi-File Upload UI</strong></td><td>Label each slot clearly. Support multi-file per slot. Show filename after upload. Confirm receipt.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Photo Spec Validator</strong></td><td>Upload passport photo → auto-check dimensions, background, face proportion. Reject non-compliant before submission.</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="pain-cluster" style="border-radius:var(--rad-lg);">
+      <summary style="background:var(--navy);color:#fff;border-radius:var(--rad-lg);">
+        <div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Cluster D · #1 question category across ALL research sources</div>
+          <span style="color:#fff;font-size:16px;">Bank Balance Anxiety — "How much is enough? Am I being judged for being middle-class?"</span>
+        </div>
+        <span class="badge p0">P0</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Bank Balance Calculator</strong></td><td>Input: Destination + Duration + No. of Travelers → Output: "Recommended minimum: ₹X lakh" with explanation. Per-country per-day benchmarks.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>"Is My Balance Enough?" Checker</strong></td><td>User inputs current balance → "✅ Your balance appears sufficient" or "⚠ Consider showing ₹X more across 3–6 months"</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>"Don't Lump-Sum Deposit" Warning</strong></td><td>Prominent early warning: "Don't deposit large sums right before applying. Banks want to see consistent savings over 3–6 months."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Profile-Based Document Checklist</strong></td><td>At profile creation: "What is your employment status?" → Salaried / Self-Employed / Business Owner / Freelancer / Homemaker / Student → each gets a different checklist</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Equivalent Assets Guide</strong></td><td>Explain how mutual funds, FDs, property can supplement (but not replace) liquid savings proof</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="pain-cluster" style="border-radius:var(--rad-lg);">
+      <summary style="background:var(--navy);color:#fff;border-radius:var(--rad-lg);">
+        <div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Cluster E · 50+ Facebook posts/week · #2 reason to abandon Europe plans</div>
+          <span style="color:#fff;font-size:16px;">VFS Appointment Hell — "No slots available. For months."</span>
+        </div>
+        <span class="badge p0">P0 · Schengen</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>VFS Slot Availability Notifier</strong></td><td>Real-time monitoring of VFS slots. "Alert me when [Country] slots open in [City]." Push notification the moment a slot drops.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td><strong>Slot Availability Dashboard (Live)</strong></td><td>All Schengen countries × all Indian cities → current slot availability + estimated wait. "Sweden: Next-day ✅ | Germany Delhi: 87 days ⚠"</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td><strong>"Strategic Country" Recommendation</strong></td><td>"Based on your itinerary and current slots, we recommend applying through Sweden/Iceland. Here's why it's allowed."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Premium Slot Clear Explanation</strong></td><td>"Standard slots are free but unavailable. VFS Premium costs ₹4,000–8,000 but is available now. Here's the difference."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="pain-cluster" style="border-radius:var(--rad-lg);">
+      <summary style="background:var(--navy);color:#fff;border-radius:var(--rad-lg);">
+        <div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Cluster F · Daily Facebook posts asking for review · #1 cited rejection cause</div>
+          <span style="color:#fff;font-size:16px;">Cover Letter Paralysis — "I don't know what to write."</span>
+        </div>
+        <span class="badge p0">P0 · Schengen</span>
+      </summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>AI Cover Letter Generator</strong></td><td>Input: Name, dates, countries, employment, purpose, accommodation → Output: personalized, embassy-ready cover letter. Not a template — unique every time.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td><strong>Cover Letter Quality Checker</strong></td><td>Upload own letter → AI scores: Does it have purpose, dates, funding, return intent? "Your letter is missing: [X]"</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>"What Embassies Look For" Guide</strong></td><td>5 elements with before/after examples. "Weak: 'I want to visit Europe.' Strong: 'I am traveling from June 3–8 for [specific purpose].'"</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Post-Rejection Cover Letter Rewrite</strong></td><td>"Based on your rejection code, here's how to update your cover letter for reapplication."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="pain-cluster" style="border-radius:var(--rad-lg);">
+      <summary style="background:var(--navy);color:#fff;border-radius:var(--rad-lg);">
+        <div>
+          <div style="font-size:11px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Clusters G–K · Rejection · Trust · Misconceptions · Schengen Rules · Post-Approval</div>
+          <span style="color:#fff;font-size:16px;">Remaining Pain Clusters — click to expand</span>
+        </div>
+      </summary>
+      <div class="det-body">
+        <h4 class="mb8" style="color:var(--coral);">G · Rejection Experience — Codes are vague, incomprehensible, unhelpful</h4>
+        <div class="table-wrap mb24">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Rejection Code Decoder</strong></td><td>Input rejection code → plain-language explanation + top 3 things to fix + reapplication checklist</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Reapplication Roadmap</strong></td><td>Post-rejection: updated checklist with gaps identified, when you can reapply, what to change</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>"Must Disclose" Guide</strong></td><td>"In your next application, you must declare your [date] rejection in question [X]. Here's exactly how to phrase it."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Financial Recovery Guide</strong></td><td>Insurance claim guide: "Does your travel insurance cover visa rejection? Here's how to check and claim."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="mb8" style="color:var(--coral);">H · Trust Deficit — The Anti-Atlys Opportunity</h4>
+        <div class="table-wrap mb24">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Refund Policy — First Screen</strong></td><td>Show refund policy BEFORE checkout, not after. "If rejected: [X]. If cancelled before: [Y]. If cancelled during: [Z]."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Speed Guarantee with Real Consequences</strong></td><td>If "3-day guarantee" offered: show what happens if not met (credit, refund, escalation). Commit, don't just promise.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Live Support for Anxious Users</strong></td><td>WhatsApp/chat support 12 hrs/day. For "travel in &lt;48 hours": human agent, not bot.</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td><strong>Visa Rejection Insurance Partner</strong></td><td>Offer travel insurance with visa rejection cover at checkout. Tick a box. Direct financial anxiety relief.</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-hi">High</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="mb8" style="color:var(--coral);">I · Destination Misconceptions — "I thought Dubai was visa-free for Indians"</h4>
+        <div class="table-wrap mb24">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>"Do I Need a Visa?" Clarity Tool</strong></td><td>Input destination → Exact requirement for Indian passport holders. "UAE: eVisa required (₹4,500–7,000) UNLESS you have valid US/UK/Schengen visa."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Vietnam eVisa Print Reminder</strong></td><td>At approval: "IMPORTANT: Print this visa before arriving. Electronic display NOT accepted at Vietnam immigration."</td><td><span class="badge p0">P0</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>"Your Schengen Unlocks Dubai" Discovery</strong></td><td>Post Schengen approval: "Your Schengen visa gives you free entry to Dubai. No UAE visa needed." → Delight + cross-sell</td><td><span class="badge p2">P2</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="mb8" style="color:var(--coral);">J · Schengen 90/180 Day Rule — Widely misunderstood, potential legal consequence</h4>
+        <div class="table-wrap mb24">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>90/180 Day Calculator</strong></td><td>Input visa validity → Shows days remaining, when they reset, max allowed stay per trip. Interactive calendar view.</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>Overstay Warning</strong></td><td>If user enters planned travel dates that would violate 90/180 rule: automatic warning before they book.</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>One-Click Schengen Insurance</strong></td><td>"Get Schengen-compliant insurance in 2 min" at checkout → Partner integration (Bajaj Allianz / HDFC ERGO)</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="mb8" style="color:var(--green);">K · Post-Approval Delight — The most wasted moment in visa UX</h4>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Feature</th><th>Description</th><th>Priority</th><th>Effort</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Approval Celebration Screen</strong></td><td>"You're going to [destination]! 🎉 Here's everything you need to know before you fly." — not just "Your visa is approved."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td><strong>"Share Your Success" Prompt</strong></td><td>After approval: "Help others — share your approval timeline (anonymized) so others can learn."</td><td><span class="badge p1">P1</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+              <tr><td><strong>Document Vault for Next Trip</strong></td><td>"Save your document list for next time — we'll pre-fill your next application."</td><td><span class="badge p2">P2</span></td><td><span class="eff eff-md">Medium</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     06 · PRODUCT RECOMMENDATIONS
+     ============================================================ -->
+<section class="section section-alt" id="recs">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">06 · Product Recommendations</div>
+      <h2>The 5 Product Bets That Change the Game</h2>
+      <div class="divider"></div>
+      <p>Five feature clusters — each addressing a fundamental user problem — that would measurably move conversion, retention, and NPS. Ranked by impact, not effort.</p>
+    </div>
+
+    <!-- Core principle -->
+    <div style="background:var(--dark);border-radius:var(--rad-lg);padding:32px 36px;margin-bottom:48px;">
+      <div class="eyebrow" style="color:rgba(255,255,255,.4);">The Product Principle</div>
+      <p style="color:#fff;font-size:20px;font-weight:600;line-height:1.5;max-width:700px;margin:10px 0 0;">"The winning product makes the Indian traveler feel <em>confident</em>, not just <em>informed.</em>"</p>
+      <p style="color:rgba(255,255,255,.6);font-size:15px;margin-top:14px;max-width:680px;line-height:1.6;">Every feature should be evaluated against this question: <em>Does this reduce anxiety — or does it just give them more information?</em> Information is not the gap. Confidence is.</p>
+    </div>
+
+    <!-- BET 1 -->
+    <div class="bet mb24">
+      <div class="bet-head">
+        <div class="bet-n">Bet 01 · Highest ROI</div>
+        <h3>Eliminate the Black Box</h3>
+        <div class="bet-tagline">"The product is never silent when the user is anxious."</div>
+      </div>
+      <div class="bet-body">
+        <div class="g2">
+          <div>
+            <p class="text-sm"><strong>The Problem:</strong> 68% of all CX calls = "where is my visa?" The current experience is silence. Users check 10–20 times/day. Every check is an anxiety spike. When processing breaches the promised time with no communication, trust collapses permanently.</p>
+            <p class="text-sm mt12"><strong>The Vision:</strong> Every moment where the user might wonder "what's happening?" → they receive proactive, plain-language, reassuring communication. The product is never silent.</p>
+            <div class="info-box mt12"><strong>Impact:</strong> Reduce status inquiry calls by 50% → 734 fewer calls/month. Immediate CX cost saving. NPS improvement.</div>
+          </div>
+          <div>
+            <h4 class="mb10">Feature Cluster</h4>
+            <div class="bet-impact">
+              <span>Plain-language status feed</span>
+              <span>Expected decision date</span>
+              <span>Proactive delay alert (SMS+Push)</span>
+              <span>Multi-channel additional docs notification</span>
+              <span>Daily "we're on it" reassurance</span>
+              <span>Status tap-to-explain</span>
+            </div>
+            <h4 class="mb8 mt16">All P0 features — Low/Medium effort</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Feature</th><th>Effort</th></tr></thead>
+                <tbody>
+                  <tr><td>Plain-language status feed</td><td><span class="eff eff-md">Medium</span></td></tr>
+                  <tr><td>Expected decision date (data-driven)</td><td><span class="eff eff-md">Medium</span></td></tr>
+                  <tr><td>Proactive delay alert</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td>Additional docs multi-channel notification</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td>Status tap-to-explain</td><td><span class="eff eff-lo">Low</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BET 2 -->
+    <div class="bet mb24">
+      <div class="bet-head">
+        <div class="bet-n">Bet 02 · Rejection Prevention</div>
+        <h3>Stop Self-Sabotage Before It Happens</h3>
+        <div class="bet-tagline">"The product knows more about what kills applications than the user does. Use it."</div>
+      </div>
+      <div class="bet-body">
+        <div class="g2">
+          <div>
+            <p class="text-sm"><strong>The Problem:</strong> The most common rejection causes are avoidable — lump-sum deposit, applying too late, generic cover letter, wrong financial proof for their employment type. None of these require the embassy to fix — they're pre-application mistakes.</p>
+            <p class="text-sm mt12"><strong>The Vision:</strong> Intervene BEFORE the mistake, not after. The product knows what kills applications. Surface that knowledge at the exact moment the user is about to make the mistake.</p>
+            <div class="warn-box mt12"><strong>The Lump-Sum Deposit Warning alone</strong> — if it prevents even 5% of Indian Schengen rejections — changes the trajectory of thousands of trips per year.</div>
+          </div>
+          <div>
+            <h4 class="mb10">Feature Cluster</h4>
+            <div class="bet-impact">
+              <span>Bank balance calculator</span>
+              <span>"Don't lump-sum deposit" warning</span>
+              <span>Profile-based document checklist</span>
+              <span>"Too close to travel" hard block</span>
+              <span>Passport expiry check</span>
+              <span>Pre-submission review screen</span>
+            </div>
+            <h4 class="mb8 mt16">All P0 features — Mostly Low effort</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Feature</th><th>Effort</th></tr></thead>
+                <tbody>
+                  <tr><td>Bank balance calculator</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td>"Don't lump-sum deposit" warning</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td>Profile-based document checklist</td><td><span class="eff eff-md">Medium</span></td></tr>
+                  <tr><td>"Too close to travel" hard block</td><td><span class="eff eff-lo">Low</span></td></tr>
+                  <tr><td>Passport expiry check</td><td><span class="eff eff-lo">Low</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BET 3 -->
+    <div class="bet mb24">
+      <div class="bet-head">
+        <div class="bet-n">Bet 03 · Category Ownership</div>
+        <h3>Own the VFS Appointment Slot Problem</h3>
+        <div class="bet-tagline">"First product to solve this owns the Schengen category."</div>
+      </div>
+      <div class="bet-body">
+        <div class="g2">
+          <div>
+            <p class="text-sm"><strong>The Problem:</strong> 1.1M Indian Schengen applicants per year. The #1 practical bottleneck is the VFS appointment slot. Delhi Germany = 90-day wait. Italy = no slots at all. Black market agents charge ₹15K–25K just for a slot. This is the #2 reason people abandon Europe plans entirely.</p>
+            <p class="text-sm mt12"><strong>The Vision:</strong> Own the alert system. Be the first thing users open every morning to check slot availability. Become the essential utility for every Indian planning a Europe trip.</p>
+            <div class="info-box mt12"><strong>Network effect:</strong> Users tell friends "Use Scapia — they alert you the moment Germany slots open." This is organic, high-trust referral.</div>
+          </div>
+          <div>
+            <h4 class="mb10">Feature Cluster</h4>
+            <div class="bet-impact">
+              <span>VFS slot availability notifier (push alert)</span>
+              <span>Live slot dashboard (all countries × cities)</span>
+              <span>Strategic country recommender</span>
+              <span>Approval rate display by country</span>
+            </div>
+            <h4 class="mb8 mt16">P0 features — High effort, High reward</h4>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Feature</th><th>Effort</th><th>Reward</th></tr></thead>
+                <tbody>
+                  <tr><td>VFS slot notifier</td><td><span class="eff eff-hi">High</span></td><td style="color:var(--green);font-weight:600;">Category-defining</td></tr>
+                  <tr><td>Live slot dashboard</td><td><span class="eff eff-hi">High</span></td><td style="color:var(--green);font-weight:600;">Daily active use driver</td></tr>
+                  <tr><td>Strategic country recommender</td><td><span class="eff eff-md">Medium</span></td><td style="color:var(--green);font-weight:600;">Trust builder</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BET 4 -->
+    <div class="bet mb24">
+      <div class="bet-head">
+        <div class="bet-n">Bet 04 · Re-engagement Gold Mine</div>
+        <h3>Make Rejection the Beginning, Not the End</h3>
+        <div class="bet-tagline">"165K Indian Schengen rejections per year. No product serves them. Every one is a potential Scapia reapplication customer."</div>
+      </div>
+      <div class="bet-body">
+        <div class="g2">
+          <div>
+            <p class="text-sm"><strong>The Problem:</strong> Post-rejection is the most emotionally raw moment in the entire visa journey. Users are confused (vague codes), devastated (financial loss + shame), and directionless (no one tells them what to fix). Every product abandons them here.</p>
+            <p class="text-sm mt12"><strong>The Vision:</strong> The moment of deepest distress is the moment of highest trust potential. Be there with clarity, compassion, and a concrete path forward. Convert a churned user back into a paying customer.</p>
+          </div>
+          <div>
+            <h4 class="mb10">Feature Cluster</h4>
+            <div class="bet-impact">
+              <span>Rejection code decoder (EU/US/UK codes)</span>
+              <span>Reapplication roadmap</span>
+              <span>"Must disclose rejection" guide</span>
+              <span>Post-rejection cover letter rewrite</span>
+              <span>Financial recovery (insurance claim guide)</span>
+              <span>Rejection-to-approval success stories</span>
+            </div>
+            <div class="info-box mt16">All Medium/Low effort. Most can ship as content features (no backend needed). Start with a Rejection Decoder web page — it'll rank #1 for "schengen rejection code [X] meaning india."</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BET 5 -->
+    <div class="bet mb40">
+      <div class="bet-head">
+        <div class="bet-n">Bet 05 · Brand Differentiation</div>
+        <h3>Trust Through Transparency — The Anti-Atlys</h3>
+        <div class="bet-tagline">"Atlys lost trust by overpromising. Win by underpromising and overdelivering."</div>
+      </div>
+      <div class="bet-body">
+        <div class="g2">
+          <div>
+            <p class="text-sm"><strong>The Problem:</strong> Low-trust category. Atlys's failure made Indian travelers skeptical of digital visa platforms again. Default is still "go to an agent — at least I have a person to blame."</p>
+            <p class="text-sm mt12"><strong>The Vision:</strong> Counter-intuitively, radical honesty builds the deepest trust. Show rejection rates. Show realistic timelines. Show real user stories (approvals AND the occasional delay). Be the one platform that tells the truth — and trust becomes a moat.</p>
+          </div>
+          <div>
+            <h4 class="mb10">Feature Cluster</h4>
+            <div class="bet-impact">
+              <span>Refund policy on first screen</span>
+              <span>Honest processing time (range, not best-case)</span>
+              <span>Speed guarantee with real consequences</span>
+              <span>Social proof: real approval stories</span>
+              <span>Live support for anxious users</span>
+            </div>
+            <div class="warn-box mt16"><strong>Design principle:</strong> Every feature in this bet is about what you DON'T do (don't hide the refund policy, don't show only the best processing time, don't use bots during crises). The absence of dishonesty IS the feature.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FULL FEATURE PRIORITY MATRIX -->
+    <h3 class="mb8">Master Feature Priority Matrix</h3>
+    <p class="text-sm text-muted mb16">All features from this research, ranked by priority. Use for roadmap planning.</p>
+    <details>
+      <summary>Expand Full Feature Matrix (40+ features)</summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Feature</th><th>Pain Cluster</th><th>Priority</th><th>Impact</th><th>Effort</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Real-time plain-language status feed</td><td>A1</td><td><span class="badge p0">P0</span></td><td>CX ↓, Retention, NPS</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Expected decision date (data-driven)</td><td>A1, A2</td><td><span class="badge p0">P0</span></td><td>CX ↓, Anxiety ↓</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Proactive delay alert (SMS+Push+Email)</td><td>A2</td><td><span class="badge p0">P0</span></td><td>Trust, Retention</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Multi-channel additional docs notification</td><td>A3</td><td><span class="badge p0">P0</span></td><td>CX ↓, Retention</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>"Too close to travel" hard warning</td><td>B1</td><td><span class="badge p0">P0</span></td><td>Trust, CX ↓, Legal</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Passport expiry check at checkout</td><td>B2</td><td><span class="badge p0">P0</span></td><td>Trust, CX ↓</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Pre-submission review screen</td><td>C1</td><td><span class="badge p0">P0</span></td><td>CX ↓, Conversion</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>30-minute edit window post-submission</td><td>C1</td><td><span class="badge p0">P0</span></td><td>Retention, Trust</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Smart multi-file upload UI</td><td>C2</td><td><span class="badge p0">P0</span></td><td>CX ↓, Conversion</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Bank balance calculator</td><td>D1</td><td><span class="badge p0">P0</span></td><td>Conversion, Trust</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>"Don't lump-sum deposit" warning</td><td>D1</td><td><span class="badge p0">P0</span></td><td>CX ↓, Trust</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Profile-based document checklist</td><td>D2</td><td><span class="badge p0">P0</span></td><td>Conversion, CX ↓</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>VFS slot availability notifier</td><td>E1</td><td><span class="badge p0">P0</span></td><td>Conversion, Retention</td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td>VFS slot dashboard (live)</td><td>E1</td><td><span class="badge p0">P0</span></td><td>Conversion, Trust</td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td>AI cover letter generator</td><td>F1</td><td><span class="badge p0">P0</span></td><td>Conversion, CX ↓</td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td>Rejection code decoder</td><td>G1</td><td><span class="badge p0">P0</span></td><td>Re-engagement, Trust</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Reapplication roadmap</td><td>G1</td><td><span class="badge p0">P0</span></td><td>Re-engagement</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>"Must disclose rejection" guide</td><td>G1</td><td><span class="badge p0">P0</span></td><td>Trust, Legal</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Refund policy — first screen placement</td><td>H2</td><td><span class="badge p0">P0</span></td><td>Trust, Conversion</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>"Do I need a visa?" clarity tool</td><td>I1</td><td><span class="badge p0">P0</span></td><td>Conversion, Trust</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Vietnam eVisa print reminder</td><td>I2</td><td><span class="badge p0">P0</span></td><td>Trust, NPS</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Status change push notifications</td><td>A1</td><td><span class="badge p0">P0</span></td><td>CX ↓, NPS</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Honest processing time display (range)</td><td>A2</td><td><span class="badge p0">P0</span></td><td>Trust, Conversion</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Human live support (&lt;48hr travel emergencies)</td><td>H1</td><td><span class="badge p0">P0</span></td><td>Retention, NPS</td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td>"Strategic country" recommender</td><td>E1</td><td><span class="badge p1">P1</span></td><td>Conversion, Trust</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Cover letter quality checker</td><td>F1</td><td><span class="badge p1">P1</span></td><td>Conversion</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>90/180 day calculator</td><td>J1</td><td><span class="badge p1">P1</span></td><td>Trust, Legal</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>One-click Schengen insurance</td><td>J2</td><td><span class="badge p1">P1</span></td><td>Revenue, Conversion</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Post-rejection cover letter rewrite</td><td>F1</td><td><span class="badge p1">P1</span></td><td>Re-engagement</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Approval celebration screen</td><td>K1</td><td><span class="badge p1">P1</span></td><td>NPS, Retention</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>"Share your success" community prompt</td><td>K1</td><td><span class="badge p1">P1</span></td><td>NPS, Community</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Pre-travel destination checklist push</td><td>B2, I2</td><td><span class="badge p1">P1</span></td><td>Trust, NPS</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Photo spec validator</td><td>C2</td><td><span class="badge p1">P1</span></td><td>CX ↓</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Social proof — real approval stories</td><td>H1</td><td><span class="badge p1">P1</span></td><td>Trust, Conversion</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Insurance with visa rejection cover (partner)</td><td>H2</td><td><span class="badge p1">P1</span></td><td>Revenue, Trust</td><td><span class="eff eff-hi">High</span></td></tr>
+              <tr><td>90/180 overstay warning</td><td>J1</td><td><span class="badge p1">P1</span></td><td>Legal risk ↓</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>"Schengen unlocks Dubai free entry" discovery</td><td>K1</td><td><span class="badge p2">P2</span></td><td>Revenue, NPS</td><td><span class="eff eff-lo">Low</span></td></tr>
+              <tr><td>Document vault for next trip</td><td>K1</td><td><span class="badge p2">P2</span></td><td>Retention</td><td><span class="eff eff-md">Med</span></td></tr>
+              <tr><td>Trip planning integration (post-approval)</td><td>K1</td><td><span class="badge p2">P2</span></td><td>Revenue</td><td><span class="eff eff-hi">High</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     APPENDIX
+     ============================================================ -->
+<section class="section" id="appendix">
+  <div class="wrap anchor">
+    <div class="sec-hd">
+      <div class="eyebrow">Appendix</div>
+      <h2>Methodology, Sources &amp; Reference Data</h2>
+      <div class="divider"></div>
+    </div>
+
+    <details open>
+      <summary>Research Methodology</summary>
+      <div class="det-body">
+        <div class="g2">
+          <div>
+            <h4 class="mb8">Data Sources Used</h4>
+            <ul class="bul text-sm">
+              <li><strong>Scapia CX Call Analysis (Primary):</strong> 2,148 call summaries from Nov 2025–Feb 2026. Analyzed for themes, frequency, exact user language, pain clusters.</li>
+              <li><strong>Tourist Helpline Facebook Group:</strong> 298,800 members. 48 live posts analyzed (Feb 2026). Represents real-time questions from Indian travelers across the journey.</li>
+              <li><strong>Google SERP &amp; PAA Data:</strong> "People Also Ask" and top search results for 30+ key visa queries for Indian travelers. Feb 2026 data.</li>
+              <li><strong>Reddit &amp; Quora:</strong> r/india, r/schengen, Quora India travel sections. Selected high-vote threads and answers.</li>
+              <li><strong>Multi-source Synthesis:</strong> 40+ additional sources including travel blogs, VFS documentation, embassy FAQs, visa rejection forums.</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="mb8">Research Scope &amp; Exclusions</h4>
+            <ul class="bul text-sm">
+              <li><strong>IN SCOPE:</strong> Indian passport holders, leisure travel (family/friends/solo holidays), credit card holder profile</li>
+              <li><strong>OUT OF SCOPE:</strong> Work visas, student visas, business visas, OCI/NRI travel, non-Indian passport holders</li>
+              <li><strong>Primary destinations analyzed:</strong> UAE, Schengen (Europe), UK, US, Vietnam, Japan, Thailand, Canada</li>
+              <li><strong>Time period:</strong> Nov 2025–Feb 2026</li>
+              <li><strong>Limitations:</strong> CX data skews toward users who had problems; Facebook group skews toward anxious/confused users. Happy, smooth journeys are underrepresented.</li>
+            </ul>
+            <h4 class="mb8 mt16">Priority Framework Used</h4>
+            <p class="text-sm">P0 = Appears in 3+ sources simultaneously AND blocks a key decision. P1 = Appears in 2+ sources AND causes significant friction. P2 = Lower volume, specific segments.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Daily Balance Benchmarks (2026) — Quick Reference</summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Country</th><th>Daily Requirement</th><th>~INR Equivalent</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>Italy</td><td>€120/day</td><td>~₹10,800</td><td>Highest requirement in Schengen zone</td></tr>
+              <tr><td>France</td><td>€65/day</td><td>~₹5,850</td><td>Moderate</td></tr>
+              <tr><td>Germany</td><td>€45–50/day</td><td>~₹4,050–4,500</td><td>Moderate; slot availability is the real problem</td></tr>
+              <tr><td>Estonia</td><td>€30/day</td><td>~₹2,700</td><td>Lowest in Schengen + high approval rate for Indians</td></tr>
+              <tr><td>Belgium (with host)</td><td>€45/day</td><td>~₹4,050</td><td>Lower if staying with sponsor</td></tr>
+              <tr><td>Belgium (hotel)</td><td>€95/day</td><td>~₹8,550</td><td>If staying in hotel</td></tr>
+              <tr><td>UAE</td><td>Not officially specified</td><td>~₹50,000 recommended</td><td>Informal benchmark from community data</td></tr>
+              <tr><td>UK</td><td>Not officially specified</td><td>3–6 months statements required</td><td>Holistic assessment, not per-day rule</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="warn-box mt12">These are 2026 benchmarks from community data — not official embassy requirements. Embassies assess holistically. Present as "community benchmarks" not "official minimums."</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Approved Schengen Travel Insurance Providers (India, 2026)</summary>
+      <div class="det-body">
+        <p class="text-sm mb12">For Schengen visa applications from India, travel insurance must be from an approved Indian insurer, covering the entire Schengen zone, the complete trip duration, and minimum €30,000 medical coverage.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Insurer</th><th>Typical Cost (15 days)</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>Bajaj Allianz</td><td>₹1,200–2,000</td><td>Most popular in community; widely accepted</td></tr>
+              <tr><td>HDFC ERGO</td><td>₹1,500–2,500</td><td>Strong coverage, widely accepted</td></tr>
+              <tr><td>ICICI Lombard</td><td>₹1,400–2,200</td><td>Widely accepted</td></tr>
+              <tr><td>Tata AIG</td><td>₹1,200–2,000</td><td>Widely accepted</td></tr>
+              <tr><td>Bharti AXA</td><td>₹1,300–2,100</td><td>Widely accepted</td></tr>
+              <tr><td>New India Assurance</td><td>₹1,000–1,800</td><td>Government insurer; universally accepted</td></tr>
+              <tr><td>Star Health</td><td>₹1,100–1,900</td><td>Widely accepted</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Schengen Country Approval Rates &amp; Slot Availability — Strategic Reference</summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Country</th><th>Approval Rate (Indians, est.)</th><th>Slot Availability (Feb 2026)</th><th>Strategy Note</th></tr></thead>
+            <tbody>
+              <tr><td>Iceland</td><td>~95–97%</td><td>✅ Generally available</td><td>Top strategic choice for Indian applicants</td></tr>
+              <tr><td>Estonia</td><td>~92–95%</td><td>✅ Generally available</td><td>Strong approval, low balance requirement</td></tr>
+              <tr><td>Lithuania</td><td>~91–95%</td><td>✅ Generally available</td><td>Good strategic option</td></tr>
+              <tr><td>Sweden</td><td>~88–92%</td><td>✅ Next-day slots often available</td><td>Widely recommended in community (community hack)</td></tr>
+              <tr><td>Germany</td><td>~82–87%</td><td>⚠ 60–90 day wait in Delhi</td><td>High demand; slot availability is key problem</td></tr>
+              <tr><td>France</td><td>~78–83%</td><td>⚠ Often unavailable</td><td>High demand; most Indians dream of Paris</td></tr>
+              <tr><td>Italy</td><td>~75–80%</td><td>❌ Frequently no slots</td><td>Highest per-day requirement + worst availability</td></tr>
+              <tr><td>Spain</td><td>~76–81%</td><td>⚠ Variable</td><td>Popular destination, moderate approval</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="info-box mt12"><strong>Key insight:</strong> The community hack — "apply through Iceland/Sweden even if you're spending most time in France/Italy" — is technically allowed under Schengen rules when days are roughly equal. A product that surfaces this officially builds enormous trust.</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Common EU Visa Rejection Codes — Full Decoder</summary>
+      <div class="det-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Code / Official Language</th><th>Plain Language</th><th>What to Fix</th></tr></thead>
+            <tbody>
+              <tr><td>"Justification of purpose and conditions of intended stay was not reliable"</td><td>Your cover letter / itinerary didn't convince them of why you're going</td><td>Specific itinerary, purpose, day-by-day plan with bookings to match</td></tr>
+              <tr><td>"Intention to leave the territory of the Member States before the expiry of the visa could not be ascertained"</td><td>You didn't prove strong enough ties to India that would make you return</td><td>Property, job letter, family in India, bank/FD, existing return bookings</td></tr>
+              <tr><td>"Insufficient means of subsistence for the duration or purpose of the intended stay"</td><td>Bank balance / financial docs weren't convincing enough</td><td>More months of statements, higher consistent balance, add FD/investment proof</td></tr>
+              <tr><td>"Unable to verify the authenticity and/or reliability of the supporting documents"</td><td>A document looked fake, unverifiable, or inconsistent</td><td>Bank-stamped statements, employer-stamped letters, no discrepancies across docs</td></tr>
+              <tr><td>"No justification for the purpose and conditions of the intended stay was provided"</td><td>Your application was missing a cover letter or had a completely generic one</td><td>Write a specific, personalized cover letter</td></tr>
+              <tr><td>"A previous visa was used in violation of Article 20(1) of the Convention"</td><td>You overstayed or misused a previous visa</td><td>Disclose accurately; explain in cover letter; demonstrate you've corrected behavior</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Document Sources &amp; Full Citation List</summary>
+      <div class="det-body">
+        <ul class="bul text-sm">
+          <li><strong>Scapia CX Call Analysis:</strong> 2,148 call summaries, internal data (Nov 2025–Feb 2026)</li>
+          <li><strong>Tourist Helpline Facebook Group:</strong> facebook.com/groups/touristhelplineIndia (298,800 members) — 48 live posts analyzed, Feb 2026</li>
+          <li><strong>Google Search Console / SERP Data:</strong> PAA data for 30+ key queries, Feb 2026</li>
+          <li><strong>Reddit:</strong> r/india, r/schengen, r/travel — selected high-vote threads</li>
+          <li><strong>Quora:</strong> India travel, visa sections — selected high-quality answers</li>
+          <li><strong>VFS Global documentation:</strong> vfsglobal.com — appointment, fees, requirements</li>
+          <li><strong>Embassy websites:</strong> German, French, Italian, UAE, UK UKVI</li>
+          <li><strong>MASTER_RESEARCH_SYNTHESIS.md:</strong> Internal 773-line synthesis document (all sources)</li>
+          <li><strong>research_raw_data.md:</strong> Internal 1,466-line raw data file (all sources)</li>
+          <li><strong>YouTube SERP data:</strong> Top video titles for "Schengen visa India 2026," "Dubai visa Indians," etc.</li>
+        </ul>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer style="background:var(--navy);padding:40px 0;margin-top:0;">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;">
+      <div>
+        <div style="color:#fff;font-weight:700;font-size:15px;">Scapia · Visa User Research Report</div>
+        <div style="color:rgba(255,255,255,.5);font-size:13px;margin-top:4px;">February 2026 · Internal Reference Document</div>
+      </div>
+      <div style="color:rgba(255,255,255,.4);font-size:12px;text-align:right;line-height:1.7;">
+        Research base: 2,148 CX calls · 298K Facebook group · 40+ sources<br>
+        Target: Indian leisure travelers · Not for redistribution
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.1);margin-top:24px;padding-top:20px;color:rgba(255,255,255,.3);font-size:11px;text-align:center;">
+      Sections: 00 Executive Summary · 01 Opportunity · 02 Traveler · 03 Journey · 04 Questions · 05 Pain Points · 06 Product Bets · Appendix
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
